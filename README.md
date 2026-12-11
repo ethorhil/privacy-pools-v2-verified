@@ -1,5 +1,11 @@
 # Privacy Pools v2 circuits: a formally verified copy
 
+> [!WARNING]
+> **Experimental work. Do not rely on it as an audit or as a security guarantee.** The
+> specification that the proof is checked against was reviewed only by the repository owner, not
+> by an expert in the protocol or in formal verification. If the specification misses or
+> misstates a property, the proof says nothing about that property.
+
 A line-by-line copy of the Privacy Pools v2 zero-knowledge circuits
 ([`privacy-pools-v2-monorepo`](https://github.com/0xbow-io/privacy-pools-v2-monorepo)) in
 [CLean](https://github.com/Verified-zkEVM/clean) (Lean 4), with a machine-checked proof that the
