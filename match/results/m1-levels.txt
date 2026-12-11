@@ -1,0 +1,16 @@
+c223-default deposit: r1cs=IDENTICAL sym=IDENTICAL wasm=IDENTICAL
+c223-default ragequit: r1cs=IDENTICAL sym=IDENTICAL wasm=IDENTICAL
+c223-default transact_1x1: r1cs=IDENTICAL sym=IDENTICAL wasm=IDENTICAL
+c223-default transact_2x2: r1cs=IDENTICAL sym=IDENTICAL wasm=IDENTICAL
+c223-O0 deposit: r1cs=differs(  376292B vs   290088B) sym=differs(  155335B vs   153461B) wasm=differs( 2341064B vs  2337270B)
+c223-O0 ragequit: r1cs=differs( 2420648B vs  1808464B) sym=differs( 1444659B vs  1424700B) wasm=differs( 3132709B vs  3085620B)
+c223-O0 transact_1x1: r1cs=differs( 6771296B vs  5083612B) sym=differs( 4328280B vs  4273266B) wasm=differs( 3312814B vs  3239462B)
+c223-O0 transact_2x2: r1cs=differs( 11497808B vs  8624960B) sym=differs( 7422043B vs  7328398B) wasm=differs( 3472523B vs  3347663B)
+c223-O1 deposit: r1cs=IDENTICAL sym=IDENTICAL wasm=IDENTICAL
+c223-O1 ragequit: r1cs=IDENTICAL sym=IDENTICAL wasm=IDENTICAL
+c223-O1 transact_1x1: r1cs=IDENTICAL sym=IDENTICAL wasm=IDENTICAL
+c223-O1 transact_2x2: r1cs=IDENTICAL sym=IDENTICAL wasm=IDENTICAL
+c223-O2 deposit: r1cs=differs(  563456B vs   290088B) sym=differs(  151465B vs   153461B) wasm=differs( 2333229B vs  2337270B)
+c223-O2 ragequit: r1cs=differs( 3070940B vs  1808464B) sym=differs( 1407020B vs  1424700B) wasm=differs( 3025173B vs  3085620B)
+c223-O2 transact_1x1: r1cs=differs( 8493036B vs  5083612B) sym=differs( 4214679B vs  4273266B) wasm=differs( 3161346B vs  3239462B)
+c223-O2 transact_2x2: r1cs=differs( 14480840B vs  8624960B) sym=differs( 7228723B vs  7328398B) wasm=differs( 3214763B vs  3347663B)

@@ -1,0 +1,19 @@
+reduction file 1: rows in 125128, wires in 125255, linear rows in 83752, wires set to a constant 3187, wires merged (x = y) 38970, rows 0 = 0 dropped 10, rows out 82961, wires out 83097, quadratic rows out 41367, linear rows out 41594
+reduction file 2: rows in 86825, wires in 86953, linear rows in 44940, wires set to a constant 862, rows 0 = 0 dropped 9, wires merged (x = y) 1, rows out 85953, wires out 86089, quadratic rows out 41367, linear rows out 44586
+wires matched up to a constant factor (not equal in value): 8
+wires tied by value: 8056; paired by structure: 0
+name pairing: 82468 pairs from the file, 8 not in either reduced system (merged or constant), 0 conflicting, 0 whose values disagree
+name pairing: plus 0 pairs unique by value that the names do not cover
+name pairing: scale factors used on the copy side (v_copy = scale * v_deployed): {-1: 148}
+common internal wires proposed by value: 82468; only in file 1 (helpers): 447; only in file 2: 3439; ambiguous by value: 9193
+helper wires: all 447 of file 1 and all 3439 of file 2 are determined by the common wires through linear rows
+linear relations among the common wires: rank 41147 in both, reduced row echelon forms equal (file 1 had 41594 linear rows, file 2 had 44586)
+quadratic rows: 41367 in each file, equal under the matching (exact check)
+name pairing: exact check took 39 s
+control note: crossing copy wires 11683 and 35091 (original ids; value class of 4 wires) is ALSO equivalent: interchangeable wires
+control: 15 crossed-pair variants (same value class and scaled wires): Counter({'different': 14, 'equivalent': 1})
+RESULT: EQUIVALENT UP TO HELPER WIRES
+
+real	12m32.900s
+user	12m22.333s
+sys	0m3.893s

@@ -1,0 +1,5 @@
+		250b7082 a20d093e 186f4622 1319aa18
+		da628a0d 8ff6d297 0121cc15 d0f9fd7f
+		4d13a88f c1ec19bb bb4422a8 dc2ee0fb
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: ZKey Ok!

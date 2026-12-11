@@ -1,0 +1,14 @@
+reduction file 1: rows in 19292, wires in 19316, linear rows in 12960, wires set to a constant 394, wires merged (x = y) 6067, rows 0 = 0 dropped 1, rows out 12830, wires out 12855, quadratic rows out 6331, linear rows out 6499
+reduction file 2: rows in 13440, wires in 13464, linear rows in 7030, wires set to a constant 132, rows 0 = 0 dropped 1, rows out 13307, wires out 13332, quadratic rows out 6331, linear rows out 6976
+wires matched up to a constant factor (not equal in value): 19
+wires tied by value: 9; paired by structure: 0
+name pairing: 12762 pairs from the file, 4 not in either reduced system (merged or constant), 0 conflicting, 0 whose values disagree
+name pairing: plus 0 pairs unique by value that the names do not cover
+name pairing: scale factors used on the copy side (v_copy = scale * v_deployed): {-1: 19}
+common internal wires proposed by value: 12762; only in file 1 (helpers): 61; only in file 2: 538; ambiguous by value: 9
+FIRST DIFFERENCE: in file 1, 2 helper wire(s) are not determined by the common wires (2 without pivot, 0 depend on another helper)
+  wires without pivot (reduced ids, first 40): [11133, 11134]
+FIRST DIFFERENCE: in file 2, 2 helper wire(s) are not determined by the common wires (2 without pivot, 0 depend on another helper)
+  wires without pivot (reduced ids, first 40): [12409, 12410]
+name pairing: exact check took 2 s
+RESULT: DIFFERENT

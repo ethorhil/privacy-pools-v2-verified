@@ -1,0 +1,147 @@
+predicate: deployed circuit (pre-check)
+deployed circuit on the 7 inputs: ok0:out 4147289475.., ok1:out 9542705311.., ok2:out 9488865045.., tok161:REFUSES, tokbig:REFUSES, value129:REFUSES, valuebig:REFUSES
+
+== honest: wires/constraints 3063 3059
+   ok0        mutant file ACCEPTS; output 4147289475..; forbidden: no
+   ok1        mutant file ACCEPTS; output 9542705311..; forbidden: no
+   ok2        mutant file ACCEPTS; output 9488865045..; forbidden: no
+   tok161     mutant file rejects; output 4035260346..; forbidden: tokenId>=2^160
+   tokbig     mutant file rejects; output 1286217530..; forbidden: tokenId>=2^160
+   value129   mutant file rejects; output 1773488500..; forbidden: value>=2^128
+   valuebig   mutant file rejects; output 1408175611..; forbidden: value>=2^128
+
+== d1: wires/constraints 2807 2802
+   ok0        mutant file ACCEPTS; output 4147289475..; forbidden: no
+   ok1        mutant file ACCEPTS; output 9542705311..; forbidden: no
+   ok2        mutant file ACCEPTS; output 9488865045..; forbidden: no
+   tok161     mutant file rejects; output 4035260346..; forbidden: tokenId>=2^160
+   tokbig     mutant file rejects; output 1286217530..; forbidden: tokenId>=2^160
+   value129   mutant file ACCEPTS; output 1773488500..; forbidden: value>=2^128
+   valuebig   mutant file ACCEPTS; output 1408175611..; forbidden: value>=2^128
+   end to end (test key) for input value129: proof verifies: OK
+
+== d2: wires/constraints 2743 2738
+   ok0        mutant file ACCEPTS; output 4147289475..; forbidden: no
+   ok1        mutant file ACCEPTS; output 9542705311..; forbidden: no
+   ok2        mutant file ACCEPTS; output 9488865045..; forbidden: no
+   tok161     mutant file ACCEPTS; output 4035260346..; forbidden: tokenId>=2^160
+   tokbig     mutant file ACCEPTS; output 1286217530..; forbidden: tokenId>=2^160
+   value129   mutant file rejects; output 1773488500..; forbidden: value>=2^128
+   valuebig   mutant file rejects; output 1408175611..; forbidden: value>=2^128
+   end to end (test key) for input tok161: proof verifies: OK
+
+== d3: wires/constraints 3065 3061
+   ok0        mutant file ACCEPTS; output 4147289475..; forbidden: no
+   ok1        mutant file ACCEPTS; output 9542705311..; forbidden: no
+   ok2        mutant file ACCEPTS; output 9488865045..; forbidden: no
+   tok161     mutant file rejects; output 4035260346..; forbidden: tokenId>=2^160
+   tokbig     mutant file rejects; output 1286217530..; forbidden: tokenId>=2^160
+   value129   mutant file ACCEPTS; output 1773488500..; forbidden: value>=2^128
+   valuebig   mutant file rejects; output 1408175611..; forbidden: value>=2^128
+   end to end (test key) for input value129: proof verifies: OK
+
+== d4: wires/constraints 3065 3061
+   ok0        mutant file ACCEPTS; output 4147289475..; forbidden: no
+   ok1        mutant file ACCEPTS; output 9542705311..; forbidden: no
+   ok2        mutant file ACCEPTS; output 9488865045..; forbidden: no
+   tok161     mutant file ACCEPTS; output 4035260346..; forbidden: tokenId>=2^160
+   tokbig     mutant file rejects; output 1286217530..; forbidden: tokenId>=2^160
+   value129   mutant file rejects; output 1773488500..; forbidden: value>=2^128
+   valuebig   mutant file rejects; output 1408175611..; forbidden: value>=2^128
+   end to end (test key) for input tok161: proof verifies: OK
+
+== d5: wires/constraints 3061 3057
+   ok0        mutant file ACCEPTS; output 4147289475..; forbidden: no
+   ok1        mutant file ACCEPTS; output 9542705311..; forbidden: no
+   ok2        mutant file ACCEPTS; output 9488865045..; forbidden: no
+   tok161     mutant file rejects; output 4035260346..; forbidden: tokenId>=2^160
+   tokbig     mutant file rejects; output 1286217530..; forbidden: tokenId>=2^160
+   value129   mutant file rejects; output 1773488500..; forbidden: value>=2^128
+   valuebig   mutant file rejects; output 1408175611..; forbidden: value>=2^128
+
+== d6: wires/constraints 3063 3059
+   ok0        mutant file ACCEPTS; output 1565008325..; forbidden: output differs from deployed
+   ok1        mutant file ACCEPTS; output 1650556724..; forbidden: output differs from deployed
+   ok2        mutant file ACCEPTS; output 7655459338..; forbidden: output differs from deployed
+   tok161     mutant file rejects; output 1127522504..; forbidden: tokenId>=2^160
+   tokbig     mutant file rejects; output 9066153093..; forbidden: tokenId>=2^160
+   value129   mutant file rejects; output 1846079275..; forbidden: value>=2^128
+   valuebig   mutant file rejects; output 1381001304..; forbidden: value>=2^128
+   end to end (test key) for input ok0: proof verifies: OK
+
+== d7: wires/constraints 3063 3059
+   ok0        mutant file ACCEPTS; output 1067161298..; forbidden: output differs from deployed
+   ok1        mutant file ACCEPTS; output 2188500613..; forbidden: output differs from deployed
+   ok2        mutant file ACCEPTS; output 2155892011..; forbidden: output differs from deployed
+   tok161     mutant file rejects; output 1365138588..; forbidden: tokenId>=2^160
+   tokbig     mutant file rejects; output 2564760320..; forbidden: tokenId>=2^160
+   value129   mutant file rejects; output 3510336495..; forbidden: value>=2^128
+   valuebig   mutant file rejects; output 1651142376..; forbidden: value>=2^128
+   end to end (test key) for input ok0: proof verifies: OK
+
+== d8: wires/constraints 3063 3059
+   ok0        mutant file ACCEPTS; output 7832523188..; forbidden: output differs from deployed
+   ok1        mutant file ACCEPTS; output 1628751051..; forbidden: output differs from deployed
+   ok2        mutant file ACCEPTS; output 1687989867..; forbidden: output differs from deployed
+   tok161     mutant file rejects; output 1884588136..; forbidden: tokenId>=2^160
+   tokbig     mutant file rejects; output 1612759900..; forbidden: tokenId>=2^160
+   value129   mutant file rejects; output 2180135926..; forbidden: value>=2^128
+   valuebig   mutant file rejects; output 4293962116..; forbidden: value>=2^128
+   end to end (test key) for input ok0: proof verifies: OK
+
+== d9: wires/constraints 3063 3059
+   ok0        mutant file ACCEPTS; output 1581818772..; forbidden: output differs from deployed
+   ok1        mutant file ACCEPTS; output 1375923687..; forbidden: output differs from deployed
+   ok2        mutant file ACCEPTS; output 1688881782..; forbidden: output differs from deployed
+   tok161     mutant file rejects; output 2149666568..; forbidden: tokenId>=2^160
+   tokbig     mutant file rejects; output 4565945078..; forbidden: tokenId>=2^160
+   value129   mutant file rejects; output 7660454504..; forbidden: value>=2^128
+   valuebig   mutant file rejects; output 7575080627..; forbidden: value>=2^128
+   end to end (test key) for input ok0: proof verifies: OK
+
+== d10: wires/constraints 3063 3059
+   ok0        mutant file ACCEPTS; output 1270146798..; forbidden: output differs from deployed
+   ok1        mutant file ACCEPTS; output 9598916350..; forbidden: output differs from deployed
+   ok2        mutant file ACCEPTS; output 1477780543..; forbidden: output differs from deployed
+   tok161     mutant file rejects; output 2175563370..; forbidden: tokenId>=2^160
+   tokbig     mutant file rejects; output 4845835906..; forbidden: tokenId>=2^160
+   value129   mutant file rejects; output 1970309123..; forbidden: value>=2^128
+   valuebig   mutant file rejects; output 1606557930..; forbidden: value>=2^128
+   end to end (test key) for input ok0: proof verifies: OK
+
+== d11: wires/constraints 2903 2899
+   ok0        mutant file ACCEPTS; output 5213204252..; forbidden: output differs from deployed
+   ok1        mutant file ACCEPTS; output 1830698891..; forbidden: output differs from deployed
+   ok2        mutant file ACCEPTS; output 5766838758..; forbidden: output differs from deployed
+   tok161     mutant file rejects; output 1344561950..; forbidden: tokenId>=2^160
+   tokbig     mutant file rejects; output 2146344373..; forbidden: tokenId>=2^160
+   value129   mutant file rejects; output 1640565940..; forbidden: value>=2^128
+   valuebig   mutant file rejects; output 1184043854..; forbidden: value>=2^128
+   end to end (test key) for input ok0: proof verifies: OK
+
+== d12: wires/constraints 3063 3059
+   ok0        mutant file ACCEPTS; output 6001786627..; forbidden: output differs from deployed
+   ok1        mutant file ACCEPTS; output 4423893543..; forbidden: output differs from deployed
+   ok2        mutant file ACCEPTS; output 1325980031..; forbidden: output differs from deployed
+   tok161     mutant file rejects; output 9591912753..; forbidden: tokenId>=2^160
+   tokbig     mutant file rejects; output 6677426299..; forbidden: tokenId>=2^160
+   value129   mutant file rejects; output 7269457402..; forbidden: value>=2^128
+   valuebig   mutant file rejects; output 5335316633..; forbidden: value>=2^128
+   end to end (test key) for input ok0: proof verifies: OK
+
+SUMMARY (mutant, wires/constraints, inputs on which the mutant accepts an assignment the deployed circuit forbids):
+  honest  3063 3059    NONE
+  d1      2807 2802    value129 [value>=2^128]; valuebig [value>=2^128]
+  d2      2743 2738    tok161 [tokenId>=2^160]; tokbig [tokenId>=2^160]
+  d3      3065 3061    value129 [value>=2^128]
+  d4      3065 3061    tok161 [tokenId>=2^160]
+  d5      3061 3057    NONE
+  d6      3063 3059    ok0 [output differs from deployed]; ok1 [output differs from deployed]; ok2 [output differs from deployed]
+  d7      3063 3059    ok0 [output differs from deployed]; ok1 [output differs from deployed]; ok2 [output differs from deployed]
+  d8      3063 3059    ok0 [output differs from deployed]; ok1 [output differs from deployed]; ok2 [output differs from deployed]
+  d9      3063 3059    ok0 [output differs from deployed]; ok1 [output differs from deployed]; ok2 [output differs from deployed]
+  d10     3063 3059    ok0 [output differs from deployed]; ok1 [output differs from deployed]; ok2 [output differs from deployed]
+  d11     2903 2899    ok0 [output differs from deployed]; ok1 [output differs from deployed]; ok2 [output differs from deployed]
+  d12     3063 3059    ok0 [output differs from deployed]; ok1 [output differs from deployed]; ok2 [output differs from deployed]
+
+MUTANTS WITH NO ACCEPTED FORBIDDEN INPUT: d5

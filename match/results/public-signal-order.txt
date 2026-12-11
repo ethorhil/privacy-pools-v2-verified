@@ -1,0 +1,11 @@
+deposit: vkey nPublic=4, IC points=5, verifier _pubSignals[4], .sym wires 1..4: OK
+   .sym order: outputCommitment, tokenId, value, context
+ragequit: vkey nPublic=7, IC points=8, verifier _pubSignals[7], .sym wires 1..7: OK
+   .sym order: nullifierHash, commitment, keystoreRoot, ownerAddress, value, tokenId, label
+transact_1x1: vkey nPublic=8, IC points=9, verifier _pubSignals[8], .sym wires 1..8: OK
+   .sym order: nullifierHashes[0], outputCommitments[0], stateRoot, keystoreRoot, associationSetRoot, amountOut, tokenIdOut, context
+transact_2x3: vkey nPublic=11, IC points=12, verifier _pubSignals[11], .sym wires 1..11: OK
+   .sym order: nullifierHashes[0], nullifierHashes[1], outputCommitments[0], ..., outputCommitments[2], stateRoot, keystoreRoot, associationSetRoot, amountOut, tokenIdOut, context
+transact_5x5: vkey nPublic=16, IC points=17, verifier _pubSignals[16], .sym wires 1..16: OK
+   .sym order: nullifierHashes[0], nullifierHashes[1], nullifierHashes[2], ..., outputCommitments[4], stateRoot, keystoreRoot, associationSetRoot, amountOut, tokenIdOut, context
+ALL 27 CHECKED; no mismatch

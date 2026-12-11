@@ -1,0 +1,2 @@
+transact_2x2 FAIL contribution 250 differs; chain hash 250 differs; final chain hash differs
+27 circuits, 1 failing

@@ -1,0 +1,8 @@
+file 1: ../upstream/privacy-pools-v2-monorepo/packages/circuits/build/ragequit/ragequit.r1cs
+file 2: match/work/copy-ragequit/ragequit.r1cs
+FIRST DIFFERENCE: headers differ
+  nWires: file 1 = 13464, file 2 = 19316
+  nPubIn: file 1 = 5, file 2 = 29
+  nPrvIn: file 1 = 24, file 2 = 0
+  nConstraints: file 1 = 13440, file 2 = 19292
+RESULT: DIFFERENT

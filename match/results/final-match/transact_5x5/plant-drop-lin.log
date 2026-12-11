@@ -1,0 +1,22 @@
+planted: drop-lin, row 52892 of file 1 (206110 rows): A=[(0, 0), (35464, 1362812252684662172556528221205365915164719658834241516014448707053349212106), (35465, 4968996345311211841338125332879448304534062443424381097592130015853683999622)] B=[(0, 1)] C=[]
+reduction file 1: rows in 206109, wires in 206301, linear rows in 137697, wires set to a constant 6301, wires merged (x = y) 63372, rows 0 = 0 dropped 26, rows out 136410, wires out 136623, quadratic rows out 68391, linear rows out 68019
+reduction file 2: rows in 142741, wires in 142937, linear rows in 73488, wires set to a constant 1422, rows 0 = 0 dropped 21, wires merged (x = y) 1, rows out 141297, wires out 141509, quadratic rows out 68391, linear rows out 72906
+wires matched up to a constant factor (not equal in value): 13
+wires tied by value: 9184; paired by structure: 0
+name pairing: 135548 pairs from the file, 20 not in either reduced system (merged or constant), 0 conflicting, 0 whose values disagree
+name pairing: plus 0 pairs unique by value that the names do not cover
+name pairing: scale factors used on the copy side (v_copy = scale * v_deployed): {-1: 274}
+common internal wires proposed by value: 135548; only in file 1 (helpers): 779; only in file 2: 5665; ambiguous by value: 11581
+helper wires: all 779 of file 1 and all 5665 of file 2 are determined by the common wires through linear rows
+FIRST DIFFERENCE: linear relations among the common wires differ: 0 reduced row(s) of file 1 not in file 2, 1 of file 2 not in file 1 (ranks 67240 vs 67241)
+  file 2: 1*c118302 + 1362812252684662172556528221205365915164719658834241516014448707053349212106*c118537 + 4968996345311211841338125332879448304534062443424381097592130015853683999622*c118538 + 560171402536365492134050707812402015214230518924235929
+name pairing: zero-valued inverse wire classes with an undetermined sign: [('main.associationSetProofs[].IsEqual_49_1742.isz.inv', 5), ('main.conservation.labelMatches[][].isz.inv', 1), ('main.conservation.outputLabelMatches[][].isz.inv', 2)]
+name pairing: sign +1 for classes ['main.conservation.outputLabelMatches[][].isz.inv']: different
+name pairing: sign +1 for classes ['main.conservation.labelMatches[][].isz.inv']: different
+name pairing: sign +1 for classes ['main.conservation.labelMatches[][].isz.inv', 'main.conservation.outputLabelMatches[][].isz.inv']: different
+name pairing: sign +1 for classes ['main.associationSetProofs[].IsEqual_49_1742.isz.inv']: different
+name pairing: sign +1 for classes ['main.associationSetProofs[].IsEqual_49_1742.isz.inv', 'main.conservation.outputLabelMatches[][].isz.inv']: different
+name pairing: sign +1 for classes ['main.associationSetProofs[].IsEqual_49_1742.isz.inv', 'main.conservation.labelMatches[][].isz.inv']: different
+name pairing: sign +1 for classes ['main.associationSetProofs[].IsEqual_49_1742.isz.inv', 'main.conservation.labelMatches[][].isz.inv', 'main.conservation.outputLabelMatches[][].isz.inv']: different
+name pairing: exact check took 234 s
+PLANTED RESULT: DIFFERENT

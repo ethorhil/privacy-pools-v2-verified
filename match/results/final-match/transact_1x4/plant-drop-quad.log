@@ -1,0 +1,19 @@
+planted: drop-quad, row 12962 of file 1 (62179 rows): A=[(8652, 1)] B=[(8652, 1)] C=[(45420, 1)]
+reduction file 1: rows in 62178, wires in 62228, linear rows in 41227, wires set to a constant 3040, wires merged (x = y) 18327, rows 0 = 0 dropped 15, rows out 40796, wires out 40857, quadratic rows out 20940, linear rows out 19856
+reduction file 2: rows in 42682, wires in 42735, linear rows in 21476, wires set to a constant 428, rows 0 = 0 dropped 11, wires merged (x = y) 1, rows out 42242, wires out 42302, quadratic rows out 20941, linear rows out 21301
+wires matched up to a constant factor (not equal in value): 59
+wires tied by value: 1327; paired by structure: 0
+name pairing: 40550 pairs from the file, 17 not in either reduced system (merged or constant), 0 conflicting, 0 whose values disagree
+name pairing: plus 0 pairs unique by value that the names do not cover
+name pairing: scale factors used on the copy side (v_copy = scale * v_deployed): {-1: 77}
+common internal wires proposed by value: 40550; only in file 1 (helpers): 211; only in file 2: 1656; ambiguous by value: 2677
+helper wires: all 211 of file 1 and all 1656 of file 2 are determined by the common wires through linear rows
+linear relations among the common wires: rank 19645 in both, reduced row echelon forms equal (file 1 had 19856 linear rows, file 2 had 21301)
+FIRST DIFFERENCE: quadratic rows differ under the matching: 0 only in file 1, 1 only in file 2 (of 20940 / 20941)
+  file 2: (-1*w17173) * (1*w17173) = (-1*w17174)
+name pairing: zero-valued inverse wire classes with an undetermined sign: [('main.conservation.labelMatches[][].isz.inv', 4), ('main.conservation.outputLabelMatches[][].isz.inv', 12)]
+name pairing: sign +1 for classes ['main.conservation.outputLabelMatches[][].isz.inv']: different
+name pairing: sign +1 for classes ['main.conservation.labelMatches[][].isz.inv']: different
+name pairing: sign +1 for classes ['main.conservation.labelMatches[][].isz.inv', 'main.conservation.outputLabelMatches[][].isz.inv']: different
+name pairing: exact check took 91 s
+PLANTED RESULT: DIFFERENT

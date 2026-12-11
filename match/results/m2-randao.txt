@@ -1,0 +1,6 @@
+slot 14767039 timestamp 1784028491: block 25530584 hash 0x50322619809ae975338eb614c2cdc30d96bdb4704dbdc154c6fce9510c1fa3be mixHash(prevrandao) 0xac2c3a9dfbd1d87fae80ae32a5171bd8e9e0e809945770e69dbc18c0b6d5a6e5
+slot 14767040 (timestamp 1784028503): no execution block (missed slot)
+slot 14767041 timestamp 1784028515: block 25530585 hash 0xb4f0021b8e5fbc615a4c65e571b165bb52dbb50c1e0468b16a272b21d25896f4 mixHash(prevrandao) 0x7abe8e631a41dd62df425ae6c2fce43a4eeb9b888554765cb787eafc9b3f4993
+prevrandao(S) xor prevrandao(S+1) = 0xd692b4fee190051d71c2f4d467ebffe2a70b7381110306ba2a3bf23c2deaef76
+sha256(beaconHash)               = 0xd692b4fee190051d71c2f4d467ebffe2a70b7381110306ba2a3bf23c2deaef76
+MATCH: the beacon value is the RANDAO reveal of slot 14767039

@@ -1,0 +1,2 @@
+witnesses: 48; copy c3b53c2f4bdfea1c; deployed b99b26f05f056969; pairing 6af2b2c4c393518c; tool semantic 64bb328b53549652 planted 1e6cc97cae010a82 ourwitness 46387ebae3976a8a
+NOTE: run WITH the by-value fill (PP_NOFILL unset): without it 2 Poseidon wires of NoteCommitment 0.1.0.4 (copy wires 11232, 11233) have no table entry from the 1x1 learning and stay unpaired (names-nofill-DIFFERENT.log); the fill pairs them by a unique value vector.

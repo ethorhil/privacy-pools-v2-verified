@@ -1,0 +1,74 @@
+copy: 68c9f50f3dc1ab4d... transact_1x1.r1cs; deployed: bd7674f7c3d59c7d... transact_1x1.r1cs
+
+######## 1. strict comparison, then comparison after the O1-style reduction of both files
+file 1 (copy):     match/work/copy-transact_1x1/transact_1x1.r1cs
+file 2 (deployed): upstream/privacy-pools-v2-monorepo/packages/circuits/build/transact_1x1/transact_1x1.r1cs
+
+== Step 1: strict comparison of the files as they are
+FIRST DIFFERENCE: headers differ
+  nWires: file 1 = 54557, file 2 = 37728
+  nPubIn: file 1 = 81, file 2 = 6
+  nPrvIn: file 1 = 0, file 2 = 75
+  nConstraints: file 1 = 54502, file 2 = 37672
+step 1: DIFFERENT
+
+== Step 2: the same reduction applied to both, then strict comparison
+reduction of file 1 (copy): rows in 54502, wires in 54557, linear rows in 36358, wires set to a constant 1777, wires merged (x = y) 16716, rows 0 = 0 dropped 6, rows out 36003, wires out 36063, quadratic rows out 18139, linear row
+reduction of file 2 (deployed): rows in 37672, wires in 37728, linear rows in 19307, wires set to a constant 374, rows 0 = 0 dropped 5, wires merged (x = y) 1, rows out 37292, wires out 37352, quadratic rows out 18139, linear rows
+inputs: file 1 has 81 public + 0 private, file 2 has 6 public + 75 private (split not compared)
+FIRST DIFFERENCE: headers differ
+  nWires: file 1 = 36063, file 2 = 37352
+  nConstraints: file 1 = 36003, file 2 = 37292
+
+-- sizes differ; diagnostic comparison that ignores the sizes, to show where:
+headers equal: {'prime': 21888242871839275222246405745257275088548364400416034343698204186575808495617, 'nPubOut': 2, 'nPubIn': 81, 'nPrvIn': 0}
+FIRST DIFFERENCE (found at refinement round 0: the neighbourhoods of radius 0 around these constraints differ):
+  356 class(es) of file 1 and 328 of file 2 have no equal-sized counterpart in the other file
+  file 1: class of 16711 constraint(s), file 2 has 16708 of this class; lowest-numbered member:
+    constraint #323: (1*w404) * (1*w404) = (1*w405)
+  file 1: class of 1 constraint(s), file 2 has 0 of this class; lowest-numbered member:
+    constraint #326: (0) * (0) = (-1297750835577988909961675294607058942664571559191272218269242399733160146547 + 2183069463609625343342424661204435662015385522357991288393179952686954024084*w407 + 1*w408)
+  file 1: class of 1 constraint(s), file 2 has 0 of this class; lowest-numbered member:
+    constraint #327: (0) * (0) = (8709619112846614759147552865560331168284141117972658517359156846033944718622 + -7266061498423634438633389053804536045105766754026813321943009179476902321146*w407 + 1*w409)
+  file 2: class of 1 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+    constraint #2: (1*w6) * (1*w88) = (1 + -1*w87)
+  file 2: class of 1 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+    constraint #34: (-1*w210) * (1*w119) = (-1*w5 + 1*w120 + 1*w121 + 1*w122 + 1*w123 + 1*w124 + 1*w125 + 1*w126 + 1*w127 + 1*w128 + 1*w129 + 1*w130 + 1*w131 + 1*w132 + 1*w133 + 1*w134 + 1*w135 + 1*w136 + 1*w137)
+  file 2: class of 62 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+    constraint #35: (1*w157) * (1*w158) = (1 + -1*w156)
+  (round 0: the constraint itself differs in shape, scale-free coefficients or term count)
+step 2: DIFFERENT (after reduction)
+
+######## 2. 48 honest inputs: deployed witness generator and the hinted solver on the copy, each witness checked against its own r1cs
+transact_1x1: 48 of 48 generated inputs give a witness that passes snarkjs wtns check on the deployed r1cs
+copy witnesses (hinted solver): 48 of 48 pass snarkjs wtns check on the copy's r1cs and have the deployed generator's outputs; solver notes on input 0: wires 54557, rows 54502; solver steps: {'propagated': 53285, 'bits': 1182, 'free-row': 2, 'default-zero': 6}
+
+######## 3. semantic comparison (equivalence up to helper wires)
+helper wires: all 181 of file 1 and all 1470 of file 2 are determined by the common wires through linear rows
+FIRST DIFFERENCE: linear relations among the common wires differ: 18 reduced row(s) of file 1 not in file 2, 18 of file 2 not in file 1 (ranks 17683 vs 17683)
+  file 1 (common-wire numbering = file 2): 1*c12 + -65536*c101 + -131072*c120 + -1*c9991 + -2*c9992 + -4*c9993 + -8*c9994 + -16*c9995 + -32*c9996 + -64*c9997 + -128*c9998 + -256*c9999 + -512*c10000 + -1024*c10001 + -2048*c10002 + 
+  file 1 (common-wire numbering = file 2): 1*c9970 + -1*c18278 + 1*c37351 + 426281677759936592021316809065178817848084678679510574715894138690250139748*z0
+  file 2: 1*c79 + -1*c96 + -2*c97 + -4*c98 + -8*c99 + -16*c100 + -32*c101
+  file 2: 1*c89 + 2*c90 + 4*c91 + 8*c92 + 16*c93 + 32*c94 + -1*c96 + -2*c97 + -4*c98 + -8*c99 + -16*c100 + -32*c101 + -45*z0
+too many pairings to search (138933081900990183928291110420480000000)
+RESULT: DIFFERENT
+
+######## 3b. the deployed-only (helper) wires, by .sym name
+Traceback (most recent call last):
+  File "tools/match-helper-names.py", line 20, in <module>
+    assert res == 'equivalent', res
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError: different
+
+######## 4. the deployed wire vector built from the COPY's witness, then proof under the deployed final key
+Traceback (most recent call last):
+  File "tools/match-pilot-ourwitness.py", line 21, in <module>
+    assert res == 'equivalent', res
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError: different
+}
+verify with deployed groth16_vkey.json: }
+
+real	3m58.430s
+user	4m29.770s
+sys	0m13.786s

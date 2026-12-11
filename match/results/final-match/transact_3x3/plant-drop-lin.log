@@ -1,0 +1,16 @@
+planted: drop-lin, row 26623 of file 1 (130258 rows): A=[(0, 0), (17862, 7274383073983310852089552248622865966526343957435290627010239102856582975839), (17863, 18108959682808283890864629390135481494732241515419551696358380317043464506853)] B=[(0, 1)] C=[]
+reduction file 1: rows in 130257, wires in 130381, linear rows in 87003, wires set to a constant 4031, wires merged (x = y) 40044, rows 0 = 0 dropped 16, rows out 86166, wires out 86303, quadratic rows out 43241, linear rows out 42925
+reduction file 2: rows in 90175, wires in 90301, linear rows in 46390, wires set to a constant 898, rows 0 = 0 dropped 13, wires merged (x = y) 1, rows out 89263, wires out 89399, quadratic rows out 43241, linear rows out 46022
+wires matched up to a constant factor (not equal in value): 20
+wires tied by value: 4541; paired by structure: 0
+name pairing: 85646 pairs from the file, 14 not in either reduced system (merged or constant), 0 conflicting, 0 whose values disagree
+name pairing: plus 0 pairs unique by value that the names do not cover
+name pairing: scale factors used on the copy side (v_copy = scale * v_deployed): {-1: 160}
+common internal wires proposed by value: 85646; only in file 1 (helpers): 467; only in file 2: 3563; ambiguous by value: 5600
+helper wires: all 467 of file 1 and all 3563 of file 2 are determined by the common wires through linear rows
+FIRST DIFFERENCE: linear relations among the common wires differ: 0 reduced row(s) of file 1 not in file 2, 1 of file 2 not in file 1 (ranks 42458 vs 42459)
+  file 2: 1*c43998 + 7274383073983310852089552248622865966526343957435290627010239102856582975839*c44043 + -3779283189030991331381776355121793593816122884996482647339823869532343988764*c44044 + 42811174250415773314842695057445923008080755537243365507
+name pairing: zero-valued inverse wire classes with an undetermined sign: [('main.conservation.labelMatches[][].isz.inv', 2)]
+name pairing: sign +1 for classes ['main.conservation.labelMatches[][].isz.inv']: different
+name pairing: exact check took 101 s
+PLANTED RESULT: DIFFERENT

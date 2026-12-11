@@ -1,0 +1,16 @@
+planted: drop-lin, row 26623 of file 1 (127687 rows): A=[(0, 0), (17858, 7274383073983310852089552248622865966526343957435290627010239102856582975839), (17859, 18108959682808283890864629390135481494732241515419551696358380317043464506853)] B=[(0, 1)] C=[]
+reduction file 1: rows in 127686, wires in 127812, linear rows in 85374, wires set to a constant 3608, wires merged (x = y) 39507, rows 0 = 0 dropped 13, rows out 84558, wires out 84695, quadratic rows out 42301, linear rows out 42257
+reduction file 2: rows in 88496, wires in 88623, linear rows in 45664, wires set to a constant 880, rows 0 = 0 dropped 11, wires merged (x = y) 1, rows out 87604, wires out 87740, quadratic rows out 42301, linear rows out 45303
+wires matched up to a constant factor (not equal in value): 9
+wires tied by value: 4291; paired by structure: 0
+name pairing: 84054 pairs from the file, 11 not in either reduced system (merged or constant), 0 conflicting, 0 whose values disagree
+name pairing: plus 0 pairs unique by value that the names do not cover
+name pairing: scale factors used on the copy side (v_copy = scale * v_deployed): {-1: 153}
+common internal wires proposed by value: 84054; only in file 1 (helpers): 455; only in file 2: 3500; ambiguous by value: 5145
+helper wires: all 455 of file 1 and all 3500 of file 2 are determined by the common wires through linear rows
+FIRST DIFFERENCE: linear relations among the common wires differ: 0 reduced row(s) of file 1 not in file 2, 1 of file 2 not in file 1 (ranks 41802 vs 41803)
+  file 2: 1*c43704 + 7274383073983310852089552248622865966526343957435290627010239102856582975839*c43749 + -3779283189030991331381776355121793593816122884996482647339823869532343988764*c43750 + 42811174250415773314842695057445923008080755537243365507
+name pairing: zero-valued inverse wire classes with an undetermined sign: [('main.conservation.labelMatches[][].isz.inv', 1)]
+name pairing: sign +1 for classes ['main.conservation.labelMatches[][].isz.inv']: different
+name pairing: exact check took 102 s
+PLANTED RESULT: DIFFERENT

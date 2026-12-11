@@ -1,0 +1,14 @@
+planted: drop-lin, row 26623 of file 1 (168172 rows): A=[(0, 0), (17915, 7274383073983310852089552248622865966526343957435290627010239102856582975839), (17916, 18108959682808283890864629390135481494732241515419551696358380317043464506853)] B=[(0, 1)] C=[]
+reduction file 1: rows in 168171, wires in 168329, linear rows in 112344, wires set to a constant 5164, wires merged (x = y) 51708, rows 0 = 0 dropped 21, rows out 111278, wires out 111453, quadratic rows out 55810, linear rows out 55468
+reduction file 2: rows in 116450, wires in 116611, linear rows in 59937, wires set to a constant 1160, rows 0 = 0 dropped 17, wires merged (x = y) 1, rows out 115272, wires out 115446, quadratic rows out 55810, linear rows out 59462
+wires matched up to a constant factor (not equal in value): 21
+wires tied by value: 2753; paired by structure: 0
+name pairing: 110591 pairs from the file, 17 not in either reduced system (merged or constant), 0 conflicting, 0 whose values disagree
+name pairing: plus 0 pairs unique by value that the names do not cover
+name pairing: scale factors used on the copy side (v_copy = scale * v_deployed): {-1: 215}
+common internal wires proposed by value: 110591; only in file 1 (helpers): 619; only in file 2: 4612; ambiguous by value: 3989
+helper wires: all 619 of file 1 and all 4612 of file 2 are determined by the common wires through linear rows
+FIRST DIFFERENCE: linear relations among the common wires differ: 0 reduced row(s) of file 1 not in file 2, 1 of file 2 not in file 1 (ranks 54849 vs 54850)
+  file 2: 1*c53854 + 7274383073983310852089552248622865966526343957435290627010239102856582975839*c53899 + -3779283189030991331381776355121793593816122884996482647339823869532343988764*c53900 + 42811174250415773314842695057445923008080755537243365507
+name pairing: exact check took 33 s
+PLANTED RESULT: DIFFERENT

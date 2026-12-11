@@ -1,0 +1,18 @@
+identical                                                              expected equivalent got equivalent ok
+wires renumbered, rows shuffled, sides rescaled                        expected equivalent got equivalent ok
+one linear row replaced by its sum with another linear row             expected equivalent got equivalent ok
+added helper wire h = x + 5 with its defining row                      expected equivalent got equivalent ok
+quadratic row split into product wire plus linear row                  expected equivalent got equivalent ok
+MUTANT: extra wire h with h*h = h only (undetermined)                  expected different  got different  ok
+     | FIRST DIFFERENCE: in file 1, 4 helper wire(s) are not determined by the common wires (4 without pivot, 0 depend on another helper)
+MUTANT: one linear row dropped                                         expected different  got different  ok
+     | FIRST DIFFERENCE: in file 1, 4 helper wire(s) are not determined by the common wires (4 without pivot, 0 depend on another helper)
+MUTANT: one quadratic row dropped                                      expected different  got different  ok
+     | FIRST DIFFERENCE: in file 1, 5 helper wire(s) are not determined by the common wires (5 without pivot, 0 depend on another helper)
+MUTANT: coefficient changed (witness no longer satisfies)              expected error      got error      ok
+     | ERROR: witness 0 does not satisfy file 2 (row 1082); nothing to compare
+MUTANT: wire pinned to a constant (stronger system; one witness)       expected different  got different  ok
+     | FIRST DIFFERENCE: in file 1, 292 helper wire(s) are not determined by the common wires (290 without pivot, 2 depend on another helper)
+
+SEMANTIC SELFTEST OK (0 wrong)
+python3 -I tools/match-r1cs-semantic-selftest.py $B/deposit.r1cs 1 $T  54.27s user 2.58s system 89% cpu 1:03.55 total

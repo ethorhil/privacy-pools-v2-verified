@@ -1,0 +1,11 @@
+.lake/
+statement/.lake/
+build-artifacts/
+match/work/
+upstream/
+node_modules/
+__pycache__/
+*.wtns
+*.ptau
+.DS_Store
+*.zkey

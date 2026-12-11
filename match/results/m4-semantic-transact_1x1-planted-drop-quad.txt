@@ -1,0 +1,76 @@
+planted: drop-quad, row 31683 of file 1 (54502 rows): A=[(21140, 1)] B=[(21136, 1)] C=[(46802, 1)]
+reduction file 1: rows in 54501, wires in 54557, linear rows in 36358, wires set to a constant 1777, wires merged (x = y) 16716, rows 0 = 0 dropped 6, rows out 36002, wires out 36063, quadratic rows out 18138, linear rows out 17864
+reduction file 2: rows in 37672, wires in 37728, linear rows in 19307, wires set to a constant 374, rows 0 = 0 dropped 5, wires merged (x = y) 1, rows out 37292, wires out 37352, quadratic rows out 18139, linear rows out 19153
+wires matched up to a constant factor (not equal in value): 61
+wires tied by value: 542; paired by structure: 0
+common internal wires proposed by value: 35256; only in file 1 (helpers): 723; only in file 2: 2012; ambiguous by value: 542
+FIRST DIFFERENCE: in file 1, 532 helper wire(s) are not determined by the common wires (523 without pivot, 9 depend on another helper)
+FIRST DIFFERENCE: in file 2, 527 helper wire(s) are not determined by the common wires (523 without pivot, 4 depend on another helper)
+tied wires paired by the linear row that determines them (round 0): 14
+tied wires paired by the linear row that determines them (round 1): 0
+tied wires paired by their quadratic rows over the matched wires (round 0): 5
+tied wires paired by their quadratic rows over the matched wires (round 1): 4
+tied wires paired by their quadratic rows over the matched wires (round 2): 0
+tied wires: 23 paired by neighbourhood fingerprints (proposal)
+common internal wires proposed by value: 35798; only in file 1 (helpers): 181; only in file 2: 1470; ambiguous by value: 542
+helper wires: all 181 of file 1 and all 1470 of file 2 are determined by the common wires through linear rows
+FIRST DIFFERENCE: linear relations among the common wires differ: 1 reduced row(s) of file 1 not in file 2, 1 of file 2 not in file 1 (ranks 17683 vs 17683)
+  file 1 (common-wire numbering = file 2): 1*c19687 + -1*c19690 + -1*z0
+  file 2: 1*c19689 + 1*c33501 + -1*c34934 + -1419461750042934013427384807288100536471311039584169518768325201496150202252*z0
+  local search: 2 differing rows, 4 candidate wires (classes of sizes [1, 1, 2])
+  classes of the candidates: size in file 2 [5, 9, 9, 2], free in file 2 [0, 0, 0, 0], free in file 1 [0, 0, 0, 0]
+    drop: wires 19687, 0: differing rows None
+    drop: wires 19689, 0: differing rows None
+    drop: wires 19690, 0: differing rows None
+    drop: wires 34934, 0: differing rows 2
+    swap: wires 19689, 19690: differing rows 2
+    shift: wires 19689, 19690: differing rows 19
+  local search: 19 differing rows, 9 candidate wires (classes of sizes [1, 1, 7])
+  classes of the candidates: size in file 2 [9, 9, 9, 9, 9, 5, 9, 9, 2], free in file 2 [1, 1, 1, 1, 1, 0, 1, 1, 0], free in file 1 [1, 1, 1, 1, 1, 0, 1, 1, 0]
+    drop: wires 101, 0: differing rows 19
+    drop: wires 123, 0: differing rows None
+    drop: wires 165, 0: differing rows None
+    drop: wires 9974, 0: differing rows None
+    drop: wires 10012, 0: differing rows None
+    drop: wires 19687, 0: differing rows None
+    drop: wires 19690, 0: differing rows None
+    drop: wires 33500, 0: differing rows 19
+    drop: wires 34934, 0: differing rows 19
+    swap: wires 101, 123: differing rows 4
+    swap: wires 101, 165: differing rows 4
+    swap: wires 101, 9974: differing rows 4
+    swap: wires 101, 10012: differing rows 4
+    swap: wires 101, 19690: differing rows 4
+    swap: wires 101, 33500: differing rows 8
+    swap: wires 123, 165: differing rows 19
+    swap: wires 123, 9974: differing rows 19
+    swap: wires 123, 10012: differing rows 13
+  local search: 13 differing rows, 8 candidate wires (classes of sizes [1, 1, 6])
+  classes of the candidates: size in file 2 [9, 9, 9, 9, 9, 5, 9, 2], free in file 2 [1, 1, 1, 1, 1, 0, 1, 0], free in file 1 [1, 1, 1, 1, 1, 0, 1, 0]
+    drop: wires 101, 0: differing rows 13
+    drop: wires 123, 0: differing rows None
+    drop: wires 165, 0: differing rows None
+    drop: wires 9974, 0: differing rows None
+    drop: wires 10012, 0: differing rows None
+    drop: wires 19687, 0: differing rows None
+    drop: wires 19690, 0: differing rows None
+    drop: wires 34934, 0: differing rows 13
+    swap: wires 101, 123: differing rows 4
+    swap: wires 101, 165: differing rows 4
+    swap: wires 101, 9974: differing rows 4
+    swap: wires 101, 10012: differing rows 4
+    swap: wires 101, 19690: differing rows 4
+    swap: wires 123, 165: differing rows 15
+    swap: wires 123, 9974: differing rows 15
+    swap: wires 123, 10012: differing rows 19
+    swap: wires 123, 19690: differing rows 15
+    swap: wires 165, 9974: differing rows 3
+named scaling: file 1 wire 35746 (partner of file 2 wire 19690) is -1 times its partner
+common internal wires proposed by value: 35797; only in file 1 (helpers): 182; only in file 2: 1471; ambiguous by value: 542
+helper wires: all 182 of file 1 and all 1471 of file 2 are determined by the common wires through linear rows
+linear relations among the common wires: rank 17682 in both, reduced row echelon forms equal (file 1 had 17864 linear rows, file 2 had 19153)
+FIRST DIFFERENCE: quadratic rows differ under the matching: 0 only in file 1, 1 only in file 2 (of 18138 / 18139)
+  file 2: (-1*w28087) * (3907936437322133798882239357929216854625914386738762547767779586427832154146*w0 + -2655813146980572477491840664036050346587420712122004942104531195910089387739*w27955 + -5123190619244291828576650675212966472593516036891009699817954465515946) = (-1*w28085)
+with the named scaling: different
+PLANTED RESULT: DIFFERENT
+FIN

@@ -1,0 +1,31 @@
+reduction file 1: rows in 94933, wires in 95020, linear rows in 63301, wires set to a constant 3324, wires merged (x = y) 28917, rows 0 = 0 dropped 14, rows out 62678, wires out 62776, quadratic rows out 31621, linear rows out 31057
+reduction file 2: rows in 65591, wires in 65681, linear rows in 33572, wires set to a constant 654, rows 0 = 0 dropped 11, wires merged (x = y) 1, rows out 64925, wires out 65023, quadratic rows out 31621, linear rows out 33304
+wires matched up to a constant factor (not equal in value): 19
+wires tied by value: 3817; paired by structure: 0
+name pairing: 62302 pairs from the file, 14 not in either reduced system (merged or constant), 0 conflicting, 0 whose values disagree
+name pairing: plus 0 pairs unique by value that the names do not cover
+name pairing: scale factors used on the copy side (v_copy = scale * v_deployed): {-1: 116}
+common internal wires proposed by value: 62302; only in file 1 (helpers): 333; only in file 2: 2580; ambiguous by value: 4685
+helper wires: all 333 of file 1 and all 2580 of file 2 are determined by the common wires through linear rows
+linear relations among the common wires: rank 30724 in both, reduced row echelon forms equal (file 1 had 31057 linear rows, file 2 had 33304)
+FIRST DIFFERENCE: quadratic rows differ under the matching: 1 only in file 1, 1 only in file 2 (of 31621 / 31621)
+  file 1: (1*w62849 + 2*w62850 + 4*w62851 + 8*w62852 + 16*w62853 + 32*w62854 + 64*w62855 + 128*w62856 + 256*w62857 + 512*w62858 + 1024*w62859 + 2048*w62860 + 4096*w62861 + 8192*w62862 + 16384*w62863 + 32768*w62864 + 65536*w62865 + 131072*w62866 + 2621) * (-1*w147) = (-1*w0 + 1*w146)
+  file 2: (-1*w62849 + -2*w62850 + -4*w62851 + -8*w62852 + -16*w62853 + -32*w62854 + -64*w62855 + -128*w62856 + -256*w62857 + -512*w62858 + -1024*w62859 + -2048*w62860 + -4096*w62861 + -8192*w62862 + -16384*w62863 + -32768*w62864 + -65536*w62865 + -13) * (1*w147) = (1*w0 + -1*w146)
+name pairing: zero-valued inverse wire classes with an undetermined sign: [('main.amountOutIsZero.inv', 1), ('main.conservation.labelMatches[][].isz.inv', 3), ('main.conservation.outputLabelMatches[][].isz.inv', 2)]
+name pairing: sign +1 for classes ['main.conservation.outputLabelMatches[][].isz.inv']: different
+name pairing: sign +1 for classes ['main.conservation.labelMatches[][].isz.inv']: different
+name pairing: sign +1 for classes ['main.conservation.labelMatches[][].isz.inv', 'main.conservation.outputLabelMatches[][].isz.inv']: different
+name pairing: sign +1 for classes ['main.amountOutIsZero.inv']: equivalent
+common internal wires proposed by value: 62302; only in file 1 (helpers): 333; only in file 2: 2580; ambiguous by value: 4685
+helper wires: all 333 of file 1 and all 2580 of file 2 are determined by the common wires through linear rows
+linear relations among the common wires: rank 30724 in both, reduced row echelon forms equal (file 1 had 31057 linear rows, file 2 had 33304)
+quadratic rows: 31621 in each file, equal under the matching (exact check)
+name pairing: scale factors now: {-1: 115}
+name pairing: exact check took 265 s
+control note: crossing copy wires 11642 and 35050 (original ids; value class of 5 wires) is ALSO equivalent: interchangeable wires
+control: 15 crossed-pair variants (same value class and scaled wires): Counter({'different': 14, 'equivalent': 1})
+RESULT: EQUIVALENT UP TO HELPER WIRES
+
+real	12m57.220s
+user	12m46.838s
+sys	0m4.429s

@@ -1,0 +1,22 @@
+planted: drop-lin, row 26623 of file 1 (135436 rows): A=[(0, 0), (17870, 7274383073983310852089552248622865966526343957435290627010239102856582975839), (17871, 18108959682808283890864629390135481494732241515419551696358380317043464506853)] B=[(0, 1)] C=[]
+reduction file 1: rows in 135435, wires in 135555, linear rows in 90279, wires set to a constant 4883, wires merged (x = y) 41118, rows 0 = 0 dropped 22, rows out 89412, wires out 89549, quadratic rows out 45139, linear rows out 44273
+reduction file 2: rows in 93557, wires in 93681, linear rows in 47848, wires set to a constant 934, rows 0 = 0 dropped 17, wires merged (x = y) 1, rows out 92605, wires out 92741, quadratic rows out 45139, linear rows out 47466
+wires matched up to a constant factor (not equal in value): 19
+wires tied by value: 10661; paired by structure: 0
+name pairing: 88848 pairs from the file, 20 not in either reduced system (merged or constant), 0 conflicting, 0 whose values disagree
+name pairing: plus 0 pairs unique by value that the names do not cover
+name pairing: scale factors used on the copy side (v_copy = scale * v_deployed): {-1: 181}
+common internal wires proposed by value: 88848; only in file 1 (helpers): 503; only in file 2: 3695; ambiguous by value: 11916
+helper wires: all 503 of file 1 and all 3695 of file 2 are determined by the common wires through linear rows
+FIRST DIFFERENCE: linear relations among the common wires differ: 0 reduced row(s) of file 1 not in file 2, 1 of file 2 not in file 1 (ranks 43770 vs 43771)
+  file 2: 1*c44610 + 7274383073983310852089552248622865966526343957435290627010239102856582975839*c44655 + -3779283189030991331381776355121793593816122884996482647339823869532343988764*c44656 + 42811174250415773314842695057445923008080755537243365507
+name pairing: zero-valued inverse wire classes with an undetermined sign: [('main.amountOutIsZero.inv', 1), ('main.conservation.labelMatches[][].isz.inv', 5), ('main.conservation.outputLabelMatches[][].isz.inv', 6)]
+name pairing: sign +1 for classes ['main.conservation.outputLabelMatches[][].isz.inv']: different
+name pairing: sign +1 for classes ['main.conservation.labelMatches[][].isz.inv']: different
+name pairing: sign +1 for classes ['main.conservation.labelMatches[][].isz.inv', 'main.conservation.outputLabelMatches[][].isz.inv']: different
+name pairing: sign +1 for classes ['main.amountOutIsZero.inv']: different
+name pairing: sign +1 for classes ['main.amountOutIsZero.inv', 'main.conservation.outputLabelMatches[][].isz.inv']: different
+name pairing: sign +1 for classes ['main.amountOutIsZero.inv', 'main.conservation.labelMatches[][].isz.inv']: different
+name pairing: sign +1 for classes ['main.amountOutIsZero.inv', 'main.conservation.labelMatches[][].isz.inv', 'main.conservation.outputLabelMatches[][].isz.inv']: different
+name pairing: exact check took 237 s
+PLANTED RESULT: DIFFERENT

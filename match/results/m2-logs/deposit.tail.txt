@@ -1,0 +1,5 @@
+		02e8e5ea bed88a67 1e0808c8 a1e1386c
+		e05fd7f6 f43be499 3e66c81b 20019541
+		2745514c 26b43a48 356e3f19 ca10fda5
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: ZKey Ok!

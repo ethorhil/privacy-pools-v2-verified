@@ -1,0 +1,85 @@
+Privacy Pools v2 circuits: a formally verified copy
+
+This repository is licensed under the GNU General Public License, version 3
+or (at your option) any later version; see LICENSE. It is published without
+any warranty.
+
+It contains material from, or derived from, the third-party works below.
+Each keeps its own copyright.
+
+1. Privacy Pools v2 circuits
+   Source:    https://github.com/0xbow-io/privacy-pools-v2-monorepo, tag v1.0.2
+              (1ee57b03a7a6a26a4bb70e9b3b49a4ca7fe2f6da), packages/circuits
+   Copyright: (c) 2025-2026 0xbow
+   License:   GPL-3.0-or-later
+   Here:      PP/Circuit/{NoteCommitment,Deposit,KeystoreLeaf,ValueConservation,
+              Ragequit,Transact}.lean transcribe the Circom templates into
+              Lean and quote their source text in comments; docs/mirror-map.md
+              quotes them line by line; PP/Mutants and match/Mutants are
+              modified copies of these transcriptions.
+
+2. circomlib
+   Source:    https://github.com/iden3/circomlib, version 2.0.5
+   Copyright: (c) 2018 0KIMS association
+   License:   GPL-3.0
+   Here:      PP/Circuit/Comparators.lean quotes the LessThan and LessEqThan
+              templates of circuits/comparators.circom.
+
+3. zk-kit binary Merkle root circuit
+   Source:    @zk-kit/binary-merkle-root.circom 2.0.0
+              (https://github.com/privacy-scaling-explorations/zk-kit.circom)
+   Copyright: (c) 2024 Ethereum Foundation
+   License:   MIT
+   Here:      PP/Circuit/BinaryMerkleRoot.lean transcribes
+              src/binary-merkle-root.circom and quotes its source text.
+
+4. zk-kit Lean IMT Solidity library
+   Source:    @zk-kit/lean-imt.sol 2.0.1
+              (https://github.com/privacy-scaling-explorations/zk-kit.solidity)
+   Copyright: (c) 2024 Ethereum Foundation
+   License:   MIT
+   Here:      statement/ref/InternalLeanIMT-2.0.1.sol is an unmodified copy of
+              InternalLeanIMT.sol, kept as the reference the statement's tree
+              model cites by line.
+
+   MIT License (items 3 and 4)
+
+   Permission is hereby granted, free of charge, to any person obtaining a
+   copy of this software and associated documentation files (the
+   "Software"), to deal in the Software without restriction, including
+   without limitation the rights to use, copy, modify, merge, publish,
+   distribute, sublicense, and/or sell copies of the Software, and to
+   permit persons to whom the Software is furnished to do so, subject to
+   the following conditions:
+
+   The above copyright notice and this permission notice shall be included
+   in all copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.
+
+5. Poseidon test vectors
+   docs/reference/poseidon-vectors/vectors.json holds ten outputs of
+   circomlibjs 0.1.7 (https://github.com/iden3/circomlibjs, GPL-3.0),
+   produced by gen.mjs in the same folder.
+
+Not included, and fetched by the user when needed:
+
+- Lean dependencies, fetched by `lake`: CLean
+  (https://github.com/Verified-zkEVM/clean, MIT, (c) 2024-2025 zkSecurity,
+  LLC; its Clean/Circomlib folder is under circomlib's license), Mathlib
+  (Apache-2.0) and their dependencies.
+- The deployed circuit files (.r1cs, .sym, .wasm, proving and verifying
+  keys, generated verifier contracts) of the pinned release, and the
+  phase-1 powers-of-tau file. The comparison in match/ reads them from a
+  clone of the upstream repository; match/results holds only outputs of
+  that comparison (logs, hashes, wire pairings).
+- The Privacy Pools v2 contracts (packages/contracts, Business Source
+  License 1.1) and SDK (MIT). No contract or SDK source file is included.
+  The statement in statement/ describes their behaviour in its own words
+  and in Lean, cites them by file and line, and quotes a few single lines.

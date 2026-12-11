@@ -1,0 +1,17 @@
+ethereum rpc https://ethereum-rpc.publicnode.com, block 26532443; eth_call only
+deposit (0xEe96Ca04d2Ab2eC9A8803eb78F39b2875dFF6fdf, 4 public signals): unchanged valid proof -> true
+  signal 0 + r (>= r, same residue for "+ r") -> false
+  signal 3 + r (>= r, same residue for "+ r") -> false
+  signal 0 = r (>= r, same residue for "+ r") -> false
+  signal 3 = r (>= r, same residue for "+ r") -> false
+ragequit (0x5a06582115953E2cAbeD8e6A0EeAE35BA430118f, 7 public signals): unchanged valid proof -> true
+  signal 0 + r (>= r, same residue for "+ r") -> false
+  signal 6 + r (>= r, same residue for "+ r") -> false
+  signal 0 = r (>= r, same residue for "+ r") -> false
+  signal 6 = r (>= r, same residue for "+ r") -> false
+transact_1x1 (0x21347145497569b34efAB7d73952208866520042, 8 public signals): unchanged valid proof -> true
+  signal 0 + r (>= r, same residue for "+ r") -> false
+  signal 7 + r (>= r, same residue for "+ r") -> false
+  signal 0 = r (>= r, same residue for "+ r") -> false
+  signal 7 = r (>= r, same residue for "+ r") -> false
+LIVE VERIFIERS: valid proof true; every signal >= r returns false

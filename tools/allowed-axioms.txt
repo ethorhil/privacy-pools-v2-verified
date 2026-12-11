@@ -1,0 +1,4 @@
+# Axioms the listed theorems may depend on. Checked by tools/check-proof.py.
+propext
+Classical.choice
+Quot.sound

@@ -1,0 +1,15 @@
+planted: drop-quad, row 3164 of file 1 (19292 rows): A=[(2090, 1)] B=[(2090, 1)] C=[(14006, 1)]
+reduction file 1: rows in 19291, wires in 19316, linear rows in 12960, wires set to a constant 394, wires merged (x = y) 6067, rows 0 = 0 dropped 1, rows out 12829, wires out 12855, quadratic rows out 6330, linear rows out 6499
+reduction file 2: rows in 13440, wires in 13464, linear rows in 7030, wires set to a constant 132, rows 0 = 0 dropped 1, rows out 13307, wires out 13332, quadratic rows out 6331, linear rows out 6976
+wires matched up to a constant factor (not equal in value): 19
+wires tied by value: 9; paired by structure: 0
+name pairing: 12762 pairs from the file, 4 not in either reduced system (merged or constant), 0 conflicting, 0 whose values disagree
+name pairing: plus 5 pairs unique by value that the names do not cover
+name pairing: scale factors used on the copy side (v_copy = scale * v_deployed): {-1: 19}
+common internal wires proposed by value: 12767; only in file 1 (helpers): 56; only in file 2: 533; ambiguous by value: 9
+helper wires: all 56 of file 1 and all 533 of file 2 are determined by the common wires through linear rows
+linear relations among the common wires: rank 6443 in both, reduced row echelon forms equal (file 1 had 6499 linear rows, file 2 had 6976)
+FIRST DIFFERENCE: quadratic rows differ under the matching: 0 only in file 1, 1 only in file 2 (of 6330 / 6331)
+  file 2: (-1*w1172) * (1*w1172) = (-1*w1173)
+name pairing: exact check took 2 s
+PLANTED RESULT: DIFFERENT

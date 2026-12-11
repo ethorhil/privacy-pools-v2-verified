@@ -1,0 +1,86 @@
+copy files: 51474aaaa475eb8e... deposit.r1cs, 2b993754a9595265... deposit.wasm
+deployed:   9da10ae46407a057... deposit.r1cs
+
+######## 1. strict comparison, then comparison after the O1-style reduction of both files
+file 1 (copy):     match/work/copy-deposit/deposit.r1cs
+file 2 (deployed): upstream/privacy-pools-v2-monorepo/packages/circuits/build/deposit/deposit.r1cs
+
+== Step 1: strict comparison of the files as they are
+FIRST DIFFERENCE: headers differ
+  nWires: file 1 = 3063, file 2 = 2065
+  nPubIn: file 1 = 5, file 2 = 3
+  nPrvIn: file 1 = 0, file 2 = 2
+  nConstraints: file 1 = 3059, file 2 = 2061
+step 1: DIFFERENT
+
+== Step 2: the same reduction applied to both, then strict comparison
+reduction of file 1 (copy): rows in 3059, wires in 3063, linear rows in 1996, wires set to a constant 316, wires merged (x = y) 775, rows out 1968, wires out 1972, quadratic rows out 1063, linear rows out 905
+reduction of file 2 (deployed): rows in 2061, wires in 2065, linear rows in 986, wires set to a constant 20, rows out 2041, wires out 2045, quadratic rows out 1063, linear rows out 978
+inputs: file 1 has 5 public + 0 private, file 2 has 3 public + 2 private (split not compared)
+FIRST DIFFERENCE: headers differ
+  nWires: file 1 = 1972, file 2 = 2045
+  nConstraints: file 1 = 1968, file 2 = 2041
+
+-- sizes differ; diagnostic comparison that ignores the sizes, to show where:
+headers equal: {'prime': 21888242871839275222246405745257275088548364400416034343698204186575808495617, 'nPubOut': 1, 'nPubIn': 5, 'nPrvIn': 0}
+FIRST DIFFERENCE (found at refinement round 0: the neighbourhoods of radius 0 around these constraints differ):
+  56 class(es) of file 1 and 75 of file 2 have no equal-sized counterpart in the other file
+  file 1: class of 1 constraint(s), file 2 has 0 of this class; lowest-numbered member:
+    constraint #302: (0) * (0) = (-9649228795550921179968489161496179019112805784819482648960746689988000105027 + 4708631805017618553541207956025172347181484537808843400823426373551242053788*w300 + 32349655563521104596620287362481655035374863668094379263017132
+  file 1: class of 1 constraint(s), file 2 has 0 of this class; lowest-numbered member:
+    constraint #303: (0) * (0) = (9404580051661045556153141322197750469914753494993931838058895231089716505569 + 3765110055750789342361257393804451773925309156270117721105613102481575981703*w300 + 345164798528609330915370333371025686027231679913630707790805713
+  file 1: class of 1 constraint(s), file 2 has 0 of this class; lowest-numbered member:
+    constraint #304: (0) * (0) = (7802415212754232901783725878129439331984971932905230248131706584443387307294 + -49684738714301073369749035791061182456037935161360748355432247732088942674*w300 + -982640905994759190830314532728433631337197303753680576009551442
+  file 2: class of 2 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+    constraint #1122: (0) * (0) = (1495559690567366259589268579089578468683135334969426769030971186646993764067 + 1*w12 + -1*w14)
+  file 2: class of 2 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+    constraint #1123: (0) * (0) = (-6703994282500560979989445930081874901355102371090652156329919603050069367661 + 1*w13 + -1*w15)
+  file 2: class of 2 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+    constraint #1124: (0) * (0) = (4699012302607670401173095243519378555459774775437383867500977735836864485879 + 1*w16 + -1*w19)
+  (round 0: the constraint itself differs in shape, scale-free coefficients or term count)
+step 2: DIFFERENT (after reduction)
+
+######## 2. honest witnesses from both generators for 48 random inputs (fewer leave bit wires tied by value: 3 inputs gave 296 tied wires, 12 gave 26, 48 give 8) (each checked by snarkjs against its own r1cs)
+input 0: deployed: [INFO]  snarkJS: WITNESS CHECKING FINISHED SUCCESSFULLY
+         copy:     [INFO]  snarkJS: WITNESS CHECKING FINISHED SUCCESSFULLY
+input 1: deployed: [INFO]  snarkJS: WITNESS CHECKING FINISHED SUCCESSFULLY
+         copy:     [INFO]  snarkJS: WITNESS CHECKING FINISHED SUCCESSFULLY
+input 2: deployed: [INFO]  snarkJS: WITNESS CHECKING FINISHED SUCCESSFULLY
+         copy:     [INFO]  snarkJS: WITNESS CHECKING FINISHED SUCCESSFULLY
+(inputs 3..47: failures, if any, are listed above)
+
+######## 3. semantic comparison (equivalence up to helper wires)
+reduction file 1: rows in 3059, wires in 3063, linear rows in 1996, wires set to a constant 316, wires merged (x = y) 775, rows out 1968, wires out 1972, quadratic rows out 1063, linear rows out 905
+reduction file 2: rows in 2061, wires in 2065, linear rows in 986, wires set to a constant 20, rows out 2041, wires out 2045, quadratic rows out 1063, linear rows out 978
+wires tied by value: 8; paired by structure: 0
+common internal wires proposed by value: 1957; only in file 1 (helpers): 8; only in file 2: 81; ambiguous by value: 8
+FIRST DIFFERENCE: in file 1, 4 helper wire(s) are not determined by the common wires (4 without pivot, 0 depend on another helper)
+FIRST DIFFERENCE: in file 2, 4 helper wire(s) are not determined by the common wires (4 without pivot, 0 depend on another helper)
+searching pairings of the tied wires; the reason the first one fails is shown:
+common internal wires proposed by value: 1965; only in file 1 (helpers): 0; only in file 2: 73; ambiguous by value: 8
+helper wires: all 0 of file 1 and all 73 of file 2 are determined by the common wires through linear rows
+FIRST DIFFERENCE: linear relations among the common wires differ: 4 reduced row(s) of file 1 not in file 2, 4 of file 2 not in file 1 (ranks 905 vs 905)
+  file 1 (common-wire numbering = file 2): 1*c14 + 9514938492368081576891868948084574033699599025238617145583365454343269070307*c564 + -4438558513900977824047969390283916981937074707496841933923575169067336175637*c565 + 2904639246475573941489146911793767975159
+  file 1 (common-wire numbering = file 2): 1*c15 + -562373640546417926407429486223498541472599984419293731009379451826786265602*c54 + 1545388268165906696743590560263939581794646478952659240977495015435265838127*c525 + 885513614879875448477718294892781918013165
+  file 2: 1*c14 + 9514938492368081576891868948084574033699599025238617145583365454343269070307*c53 + -4438558513900977824047969390283916981937074707496841933923575169067336175637*c54 + 29046392464755739414891469117937679751595173773444723257946085679
+  file 2: 1*c15 + 3194319252622945113996922912334936007300443582945084489293199696880866037782*c53 + -4733618770821951251685733245521444014537514383115997015814864309971762928808*c54 + 83520792158403709892019698655552444827073447810505135827245182294
+wires tied by value (8 in 4 classes) paired by search: pairing 8 of 16 passed all the exact checks below
+common internal wires proposed by value: 1965; only in file 1 (helpers): 0; only in file 2: 73; ambiguous by value: 8
+helper wires: all 0 of file 1 and all 73 of file 2 are determined by the common wires through linear rows
+linear relations among the common wires: rank 905 in both, reduced row echelon forms equal (file 1 had 905 linear rows, file 2 had 978)
+quadratic rows: 1063 in each file, equal under the matching (exact check)
+RESULT: EQUIVALENT UP TO HELPER WIRES
+
+######## 3b. the deployed-only (helper) wires, by .sym name
+--- 73 helper wires of file B by name pattern:
+20 main.commitmentHasher.pEx.ark[#].out[#]
+20 main.labelHasher.pEx.ark[#].out[#]
+33 main.precommitmentHasher.pEx.ark[#].out[#]
+
+######## 4. the deployed wire vector built from the COPY's witness, then proof under the deployed final key
+vector built from file 1's witness satisfies file 2's constraints: yes
+entries equal to file 2's own witness for the same inputs: 2065 of 2065
+wrote match/work/pilot-deposit/projected0.wtns
+proof produced with the deployed groth16_pkey.zkey
+verify with deployed groth16_vkey.json: [INFO]  snarkJS: OK!
+the copy's own witness (3063 entries) against the deployed key (expected to fail, wrong size): [ERROR] snarkJS: Error: Invalid witness length. Circuit: 2065, witness: 3063

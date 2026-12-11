@@ -1,0 +1,5 @@
+		4fd246a9 83b43f42 44d09c24 ebf17576
+		89a63b7e 6e487970 0ad2fc86 6556c520
+		25d6e581 9c031df6 f2f8214d 2b3d845d
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: ZKey Ok!

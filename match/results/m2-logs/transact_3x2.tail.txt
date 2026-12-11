@@ -1,0 +1,5 @@
+		5cd6818b 77ec78a7 686ab797 366e36ef
+		feac2d42 0c5b8a03 3cab55cf cae0f977
+		cba10755 5fc1f6c1 c0cebbba db3457f5
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: ZKey Ok!

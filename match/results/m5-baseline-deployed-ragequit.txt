@@ -1,0 +1,15 @@
+honest: [INFO]  snarkJS: OK!
+tampered (public signal #0 of 7 +1, proof unchanged): proof produced=yes, verifier says: [ERROR] snarkJS: Invalid proof
+tampered (public signal #1 of 7 +1, proof unchanged): proof produced=yes, verifier says: [ERROR] snarkJS: Invalid proof
+tampered (public signal #2 of 7 +1, proof unchanged): proof produced=yes, verifier says: [ERROR] snarkJS: Invalid proof
+tampered (public signal #3 of 7 +1, proof unchanged): proof produced=yes, verifier says: [ERROR] snarkJS: Invalid proof
+tampered (public signal #4 of 7 +1, proof unchanged): proof produced=yes, verifier says: [ERROR] snarkJS: Invalid proof
+tampered (public signal #5 of 7 +1, proof unchanged): proof produced=yes, verifier says: [ERROR] snarkJS: Invalid proof
+tampered (public signal #6 of 7 +1, proof unchanged): proof produced=yes, verifier says: [ERROR] snarkJS: Invalid proof
+tampered (pi_a and pi_c exchanged): proof produced=yes, verifier says: [ERROR] snarkJS: Invalid proof
+tampered (proof from a witness with output #1 changed by +1 (own public signals)): proof produced=yes, verifier says: [ERROR] snarkJS: Invalid proof
+tampered (proof of the edited witness, honest public signals): proof produced=yes, verifier says: [ERROR] snarkJS: Invalid proof
+tampered (proof from a witness with internal entry 13463 changed by +1 (public signals unchanged)): proof produced=yes, verifier says: [ERROR] snarkJS: Invalid proof
+control: honest proof for the other input: [INFO]  snarkJS: OK!
+tampered (valid proof of another input, public signals of the first): proof produced=yes, verifier says: [ERROR] snarkJS: Invalid proof
+M5 RESULT: honest verified, all tampered cases rejected

@@ -1,0 +1,16 @@
+planted: drop-lin, row 26623 of file 1 (195754 rows): A=[(0, 0), (17952, 7274383073983310852089552248622865966526343957435290627010239102856582975839), (17953, 18108959682808283890864629390135481494732241515419551696358380317043464506853)] B=[(0, 1)] C=[]
+reduction file 1: rows in 195753, wires in 195953, linear rows in 131145, wires set to a constant 4597, wires merged (x = y) 61224, rows 0 = 0 dropped 14, rows out 129918, wires out 130131, quadratic rows out 64595, linear rows out 65323
+reduction file 2: rows in 135977, wires in 136177, linear rows in 70572, wires set to a constant 1350, rows 0 = 0 dropped 13, wires merged (x = y) 1, rows out 134613, wires out 134825, quadratic rows out 64595, linear rows out 70018
+wires matched up to a constant factor (not equal in value): 22
+wires tied by value: 12057; paired by structure: 0
+name pairing: 129144 pairs from the file, 8 not in either reduced system (merged or constant), 0 conflicting, 0 whose values disagree
+name pairing: plus 0 pairs unique by value that the names do not cover
+name pairing: scale factors used on the copy side (v_copy = scale * v_deployed): {-1: 234}
+common internal wires proposed by value: 129144; only in file 1 (helpers): 707; only in file 2: 5401; ambiguous by value: 13338
+helper wires: all 707 of file 1 and all 5401 of file 2 are determined by the common wires through linear rows
+FIRST DIFFERENCE: linear relations among the common wires differ: 0 reduced row(s) of file 1 not in file 2, 1 of file 2 not in file 1 (ranks 64616 vs 64617)
+  file 2: 1*c62502 + 7274383073983310852089552248622865966526343957435290627010239102856582975839*c62547 + -3779283189030991331381776355121793593816122884996482647339823869532343988764*c62548 + 42811174250415773314842695057445923008080755537243365507
+name pairing: zero-valued inverse wire classes with an undetermined sign: [('main.conservation.labelMatches[][].isz.inv', 1)]
+name pairing: sign +1 for classes ['main.conservation.labelMatches[][].isz.inv']: different
+name pairing: exact check took 75 s
+PLANTED RESULT: DIFFERENT

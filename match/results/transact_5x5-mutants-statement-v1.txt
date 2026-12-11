@@ -1,0 +1,93 @@
+predicate: statement @ tag statement-v1 = 961cd6e: T1-T8 (oracle: match-statement-oracle-transact.mjs; T5-T7 integer arithmetic)
+
+== honest (5x5)
+   base       mutant file ACCEPTS (wtns check PASS); forbidden by the statement: no
+   depth6     mutant file rejects (no witness)
+   inherit    mutant file rejects (no witness)
+   leaftag    mutant file rejects (no witness)
+   orig       mutant file ACCEPTS (wtns check PASS); forbidden by the statement: no
+   perlabel   mutant file rejects (no witness)
+   range128   mutant file rejects (no witness)
+   tokencons  mutant file rejects (no witness)
+
+== leaftag (5x5)
+   base       mutant file rejects (no witness)
+   depth6     mutant file rejects (no witness)
+   inherit    mutant file rejects (no witness)
+   leaftag    mutant file ACCEPTS (wtns check PASS); forbidden by the statement: T2 note 0 not in state (stateRoot 17263665.. != climb 50625607..)
+   orig       mutant file rejects (no witness)
+   perlabel   mutant file rejects (no witness)
+   range128   mutant file rejects (no witness)
+   tokencons  mutant file rejects (no witness)
+
+== depth6 (5x5)
+   base       mutant file ACCEPTS (wtns check PASS); forbidden by the statement: no
+   depth6     mutant file ACCEPTS (wtns check PASS); forbidden by the statement: T2 note 0 not in state (stateRoot 0.. != climb 15681938..)
+   inherit    mutant file rejects (no witness)
+   leaftag    mutant file rejects (no witness)
+   orig       mutant file ACCEPTS (wtns check PASS); forbidden by the statement: no
+   perlabel   mutant file rejects (no witness)
+   range128   mutant file rejects (no witness)
+   tokencons  mutant file rejects (no witness)
+
+== range128 (5x5)
+   base       mutant file ACCEPTS (wtns check PASS); forbidden by the statement: no
+   depth6     mutant file rejects (no witness)
+   inherit    mutant file rejects (no witness)
+   leaftag    mutant file rejects (no witness)
+   orig       mutant file ACCEPTS (wtns check PASS); forbidden by the statement: no
+   perlabel   mutant file rejects (no witness)
+   range128   mutant file ACCEPTS (wtns check PASS); forbidden by the statement: T5 conservation (spent 5, created 21888242871839275222246405745257275088548364400416034343698204186575808495616, paid out 6 in token 812280..); T6 label 77370608.. receives more than was spent under it
+   tokencons  mutant file rejects (no witness)
+
+== inherit (5x5)
+   base       mutant file ACCEPTS (wtns check PASS); forbidden by the statement: no
+   depth6     mutant file rejects (no witness)
+   inherit    mutant file ACCEPTS (wtns check PASS); forbidden by the statement: T7 output 0 label 77370608.. is no spent note label
+   leaftag    mutant file rejects (no witness)
+   orig       mutant file ACCEPTS (wtns check PASS); forbidden by the statement: no
+   perlabel   mutant file rejects (no witness)
+   range128   mutant file rejects (no witness)
+   tokencons  mutant file rejects (no witness)
+
+== perlabel (5x5)
+   base       mutant file ACCEPTS (wtns check PASS); forbidden by the statement: no
+   depth6     mutant file rejects (no witness)
+   inherit    mutant file rejects (no witness)
+   leaftag    mutant file rejects (no witness)
+   orig       mutant file ACCEPTS (wtns check PASS); forbidden by the statement: no
+   perlabel   mutant file ACCEPTS (wtns check PASS); forbidden by the statement: T6 label 58734301.. receives more than was spent under it
+   range128   mutant file rejects (no witness)
+   tokencons  mutant file rejects (no witness)
+
+== tokencons (5x5)
+   base       mutant file ACCEPTS (wtns check PASS); forbidden by the statement: no
+   depth6     mutant file rejects (no witness)
+   inherit    mutant file rejects (no witness)
+   leaftag    mutant file rejects (no witness)
+   orig       mutant file ACCEPTS (wtns check PASS); forbidden by the statement: no
+   perlabel   mutant file rejects (no witness)
+   range128   mutant file rejects (no witness)
+   tokencons  mutant file ACCEPTS (wtns check PASS); forbidden by the statement: T5 conservation (spent 5661288313994124620533790248830, created 0, paid out 5661288313994124620533790248830 in token 812280..)
+
+accepted-and-forbidden per mutant: {'leaftag': ['leaftag'], 'depth6': ['depth6'], 'range128': ['range128'], 'inherit': ['inherit'], 'perlabel': ['perlabel'], 'tokencons': ['tokencons']}
+FIN
+-- leaftag / leaftag
+wtns check on the mutant's r1cs: PASS
+proof under the test key verifies: [INFO]  snarkJS: OK!
+-- depth6 / depth6
+wtns check on the mutant's r1cs: PASS
+proof under the test key verifies: [INFO]  snarkJS: OK!
+-- range128 / range128
+wtns check on the mutant's r1cs: PASS
+proof under the test key verifies: [INFO]  snarkJS: OK!
+-- inherit / inherit
+wtns check on the mutant's r1cs: PASS
+proof under the test key verifies: [INFO]  snarkJS: OK!
+-- perlabel / perlabel
+wtns check on the mutant's r1cs: PASS
+proof under the test key verifies: [INFO]  snarkJS: OK!
+-- tokencons / tokencons
+wtns check on the mutant's r1cs: PASS
+proof under the test key verifies: [INFO]  snarkJS: OK!
+PROOFS-FIN

@@ -1,0 +1,16 @@
+deposit
+FIRST DIFFERENCE: quadratic rows differ under the matching: 2 only in file 1, 2 only in file 2 (of 1063 / 1063)
+helper wires: all 0 of file 1 and all 73 of file 2 are determined by the common wires through linear rows
+FIRST DIFFERENCE: linear relations among the common wires differ: 4 reduced row(s) of file 1 not in file 2, 4 of file 2 not in file 1 (ranks 905 vs 905)
+helper wires: all 0 of file 1 and all 73 of file 2 are determined by the common wires through linear rows
+quadratic rows: 1063 in each file, equal under the matching (exact check)
+RESULT: EQUIVALENT UP TO HELPER WIRES
+ragequit
+FIRST DIFFERENCE: in file 2, 8 helper wire(s) are not determined by the common wires (8 without pivot, 0 depend on another helper)
+helper wires: all 56 of file 1 and all 533 of file 2 are determined by the common wires through linear rows
+FIRST DIFFERENCE: quadratic rows differ under the matching: 13 only in file 1, 13 only in file 2 (of 6331 / 6331)
+helper wires: all 56 of file 1 and all 533 of file 2 are determined by the common wires through linear rows
+quadratic rows: 6331 in each file, equal under the matching (exact check)
+RESULT: EQUIVALENT UP TO HELPER WIRES
+
+[exited with code 0]

@@ -1,0 +1,5 @@
+		b85da5fa a6e019a4 bdf6bf17 fc4f8e1c
+		9903bd84 d276f288 706ee7c5 e6e030c4
+		67940a4f 075c230f 58add25c f63e3ae8
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: ZKey Ok!

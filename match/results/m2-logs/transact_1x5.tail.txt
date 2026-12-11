@@ -1,0 +1,5 @@
+		339075f9 cb92006d aadb12cd be46bc2f
+		456ec48f 0581e0c7 d9699551 1e91776d
+		ee4540c2 36aae5f5 87bf185f 1e1f35d8
+[INFO]  snarkJS: -------------------------
+[INFO]  snarkJS: ZKey Ok!

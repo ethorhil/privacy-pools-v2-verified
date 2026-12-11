@@ -1,0 +1,42 @@
+planted: drop-lin, row 31917 of file 1 (54502 rows): A=[(21298, 21888242871839275222246405745257275088548364400416034343698204186575808495616), (21303, 20610044620390669568576544581344290063113569364939808763657526079975910100562), (21305, 1)] B=[(0, 1)] C=[]
+reduction file 1: rows in 54501, wires in 54557, linear rows in 36357, wires set to a constant 1777, wires merged (x = y) 16716, rows 0 = 0 dropped 6, rows out 36002, wires out 36063, quadratic rows out 18139, linear rows out 17863
+reduction file 2: rows in 37672, wires in 37728, linear rows in 19307, wires set to a constant 374, rows 0 = 0 dropped 5, wires merged (x = y) 1, rows out 37292, wires out 37352, quadratic rows out 18139, linear rows out 19153
+wires matched up to a constant factor (not equal in value): 61
+wires tied by value: 542; paired by structure: 0
+common internal wires proposed by value: 35256; only in file 1 (helpers): 723; only in file 2: 2012; ambiguous by value: 542
+FIRST DIFFERENCE: in file 1, 532 helper wire(s) are not determined by the common wires (523 without pivot, 9 depend on another helper)
+FIRST DIFFERENCE: in file 2, 527 helper wire(s) are not determined by the common wires (523 without pivot, 4 depend on another helper)
+tied wires paired by the linear row that determines them (round 0): 14
+tied wires paired by the linear row that determines them (round 1): 0
+tied wires paired by their quadratic rows over the matched wires (round 0): 5
+tied wires paired by their quadratic rows over the matched wires (round 1): 4
+tied wires paired by their quadratic rows over the matched wires (round 2): 0
+tied wires: 23 paired by neighbourhood fingerprints (proposal)
+common internal wires proposed by value: 35798; only in file 1 (helpers): 181; only in file 2: 1470; ambiguous by value: 542
+helper wires: all 181 of file 1 and all 1470 of file 2 are determined by the common wires through linear rows
+FIRST DIFFERENCE: linear relations among the common wires differ: 105 reduced row(s) of file 1 not in file 2, 106 of file 2 not in file 1 (ranks 17682 vs 17683)
+  file 1 (common-wire numbering = file 2): 1*c27685 + 7306252464653901581820509283538350908438569619616845442794525543820295655643*c27715 + -4946738211635698001826400165189673720404842164239072943363525943860391241956*c27930 + -8504645574697989446193117964628848027431324506054510697
+  file 1 (common-wire numbering = file 2): 1*c27686 + 2949663801008418746462704789301491777145634309474125244285110236591953855661*c27715 + 2919837949293202216206672608841105012546677319328224051483383631344168943116*c27930 + 639003222836371278367698447084245686996401541345254111272
+  file 2: 1*c27685 + 7306252464653901581820509283538350908438569619616845442794525543820295655643*c27715 + 1624269603083260281735159683510686721022657431933039006875154660700024582213*c27955 + 806639050660857637799921165497682265459842390334420707349
+  file 2: 1*c27686 + 2949663801008418746462704789301491777145634309474125244285110236591953855661*c27715 + -8625146520709838510125158039371259955712927040868244887253023467633145102046*c27955 + 55269212382785594891820396143888723375697777712314669956
+  local search: 211 differing rows, 4 candidate wires (classes of sizes [1, 1, 2])
+  classes of the candidates: size in file 2 [5, 9, 9, 2], free in file 2 [0, 0, 0, 0], free in file 1 [0, 0, 0, 0]
+    drop: wires 19687, 0: differing rows None
+    drop: wires 19689, 0: differing rows None
+    drop: wires 19690, 0: differing rows None
+    drop: wires 34934, 0: differing rows 211
+    swap: wires 19689, 19690: differing rows 211
+    shift: wires 19689, 19690: differing rows 209
+  local search: 209 differing rows, 0 candidate wires (classes of sizes [])
+  classes of the candidates: size in file 2 [], free in file 2 [], free in file 1 []
+local search on the pairing of tied wires: 6 evaluations, 180 s; differing rows left: 209
+common internal wires proposed by value: 35797; only in file 1 (helpers): 182; only in file 2: 1471; ambiguous by value: 542
+helper wires: all 182 of file 1 and all 1471 of file 2 are determined by the common wires through linear rows
+FIRST DIFFERENCE: linear relations among the common wires differ: 104 reduced row(s) of file 1 not in file 2, 105 of file 2 not in file 1 (ranks 17681 vs 17682)
+  file 1 (common-wire numbering = file 2): 1*c27685 + 7306252464653901581820509283538350908438569619616845442794525543820295655643*c27715 + -4946738211635698001826400165189673720404842164239072943363525943860391241956*c27930 + -8504645574697989446193117964628848027431324506054510697
+  file 1 (common-wire numbering = file 2): 1*c27686 + 2949663801008418746462704789301491777145634309474125244285110236591953855661*c27715 + 2919837949293202216206672608841105012546677319328224051483383631344168943116*c27930 + 639003222836371278367698447084245686996401541345254111272
+  file 2: 1*c27685 + 7306252464653901581820509283538350908438569619616845442794525543820295655643*c27715 + 1624269603083260281735159683510686721022657431933039006875154660700024582213*c27955 + 806639050660857637799921165497682265459842390334420707349
+  file 2: 1*c27686 + 2949663801008418746462704789301491777145634309474125244285110236591953855661*c27715 + -8625146520709838510125158039371259955712927040868244887253023467633145102046*c27955 + 55269212382785594891820396143888723375697777712314669956
+too many pairings to search (362880)
+PLANTED RESULT: DIFFERENT
+FIN

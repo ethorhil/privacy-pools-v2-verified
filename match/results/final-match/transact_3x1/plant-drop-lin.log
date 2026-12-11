@@ -1,0 +1,16 @@
+planted: drop-lin, row 26623 of file 1 (125128 rows): A=[(0, 0), (17854, 7274383073983310852089552248622865966526343957435290627010239102856582975839), (17855, 18108959682808283890864629390135481494732241515419551696358380317043464506853)] B=[(0, 1)] C=[]
+reduction file 1: rows in 125127, wires in 125255, linear rows in 83751, wires set to a constant 3187, wires merged (x = y) 38970, rows 0 = 0 dropped 10, rows out 82960, wires out 83097, quadratic rows out 41367, linear rows out 41593
+reduction file 2: rows in 86825, wires in 86953, linear rows in 44940, wires set to a constant 862, rows 0 = 0 dropped 9, wires merged (x = y) 1, rows out 85953, wires out 86089, quadratic rows out 41367, linear rows out 44586
+wires matched up to a constant factor (not equal in value): 8
+wires tied by value: 8056; paired by structure: 0
+name pairing: 82468 pairs from the file, 8 not in either reduced system (merged or constant), 0 conflicting, 0 whose values disagree
+name pairing: plus 0 pairs unique by value that the names do not cover
+name pairing: scale factors used on the copy side (v_copy = scale * v_deployed): {-1: 148}
+common internal wires proposed by value: 82468; only in file 1 (helpers): 447; only in file 2: 3439; ambiguous by value: 9193
+helper wires: all 447 of file 1 and all 3439 of file 2 are determined by the common wires through linear rows
+FIRST DIFFERENCE: linear relations among the common wires differ: 0 reduced row(s) of file 1 not in file 2, 1 of file 2 not in file 1 (ranks 41146 vs 41147)
+  file 2: 1*c43418 + 7274383073983310852089552248622865966526343957435290627010239102856582975839*c43463 + -3779283189030991331381776355121793593816122884996482647339823869532343988764*c43464 + 42811174250415773314842695057445923008080755537243365507
+name pairing: zero-valued inverse wire classes with an undetermined sign: [('main.conservation.labelMatches[][].isz.inv', 1)]
+name pairing: sign +1 for classes ['main.conservation.labelMatches[][].isz.inv']: different
+name pairing: exact check took 77 s
+PLANTED RESULT: DIFFERENT

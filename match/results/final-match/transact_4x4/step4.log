@@ -1,0 +1,6 @@
+vector built from file 1's witness satisfies file 2's constraints: yes
+entries equal to file 2's own witness for the same inputs: 116611 of 116611
+wrote match/work/step4n-transact_4x4/projected0.wtns
+[INFO]  snarkJS: WITNESS CHECKING FINISHED SUCCESSFULLY
+proof produced with the deployed groth16_pkey.zkey
+verify with deployed groth16_vkey.json: [INFO]  snarkJS: OK!

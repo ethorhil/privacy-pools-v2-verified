@@ -1,0 +1,60 @@
+stateRoot +1                                                   deployed reject copy reject agree (rows violated)
+keystoreRoot +1                                                deployed reject copy reject agree (rows violated)
+associationSetRoot +1                                          deployed reject copy reject agree (rows violated)
+amountOut +1                                                   deployed reject copy reject agree (rows violated)
+tokenIdOut +1                                                  deployed ACCEPT copy ACCEPT agree 
+context +1                                                     deployed ACCEPT copy ACCEPT agree 
+ownerAddress +1                                                deployed reject copy reject agree (rows violated)
+privateNullifyingKey +1                                        deployed reject copy reject agree (rows violated)
+privateRevocableKey +1                                         deployed reject copy reject agree (rows violated)
+keystoreLeafIndex +1                                           deployed reject copy reject agree (rows violated)
+tokenId +1                                                     deployed reject copy reject agree (rows violated)
+amountOut = 2^128                                              deployed reject copy reject agree (rows violated)
+tokenIdOut = 2^160                                             deployed reject copy reject agree (rows violated)
+tokenId = 2^160                                                deployed reject copy reject agree (rows violated)
+tokenIdOut = 0                                                 deployed ACCEPT copy ACCEPT agree 
+tokenIdOut = tokenId + 1                                       deployed ACCEPT copy ACCEPT agree 
+keystoreTreeDepth +1                                           deployed reject copy reject agree (rows violated)
+keystoreTreeDepth = 19                                         deployed reject copy reject agree (rows violated)
+keystoreTreeDepth = 63                                         deployed reject copy reject agree (rows violated)
+keystoreTreeDepth = 64                                         deployed reject copy reject agree (rows violated)
+keystoreTreeDepth = 0                                          deployed reject copy reject agree (rows violated)
+keystoreTreeDepth = p-1                                        deployed reject copy reject agree (rows violated)
+keystoreTreeDepth = 2^250                                      deployed reject copy reject agree (rows violated)
+keystoreLeafIndex = 2^depth                                    deployed reject copy reject agree (rows violated)
+keystoreSiblings[0] +1                                         deployed reject copy reject agree (rows violated)
+keystoreSiblings[17] +1 (above the depth unless depth=18)      deployed reject copy reject agree (rows violated)
+noteSecret[0] +1                                               deployed reject copy reject agree (rows violated)
+value[0] +1                                                    deployed reject copy reject agree (rows violated)
+label[0] +1                                                    deployed reject copy reject agree (rows violated)
+stateLeafIndex[0] +1                                           deployed reject copy reject agree (rows violated)
+stateTreeDepth[0] +1                                           deployed reject copy reject agree (rows violated)
+associationSetLeafIndex[0] +1                                  deployed reject copy reject agree (rows violated)
+associationSetTreeDepth[0] +1                                  deployed reject copy reject agree (rows violated)
+timestamp[0] +1                                                deployed reject copy reject agree (rows violated)
+value[0] = 2^128                                               deployed reject copy reject agree (rows violated)
+value[0] = p-1                                                 deployed reject copy reject agree (rows violated)
+stateTreeDepth[0] = 0                                          deployed reject copy reject agree (rows violated)
+stateTreeDepth[0] = 19                                         deployed reject copy reject agree (rows violated)
+stateTreeDepth[0] = 23                                         deployed reject copy reject agree (rows violated)
+stateTreeDepth[0] = 64                                         deployed reject copy reject agree (rows violated)
+stateTreeDepth[0] = 2^250                                      deployed reject copy reject agree (rows violated)
+associationSetTreeDepth[0] = 0                                 deployed reject copy reject agree (rows violated)
+associationSetTreeDepth[0] = 19                                deployed reject copy reject agree (rows violated)
+associationSetTreeDepth[0] = 23                                deployed reject copy reject agree (rows violated)
+associationSetTreeDepth[0] = 64                                deployed reject copy reject agree (rows violated)
+associationSetTreeDepth[0] = 2^250                             deployed reject copy reject agree (rows violated)
+stateSiblings[0][0] +1                                         deployed reject copy reject agree (rows violated)
+stateSiblings[0][21] +1 (above the depth unless depth=22)      deployed ACCEPT copy ACCEPT agree 
+associationSetSiblings[0][0] +1                                deployed reject copy reject agree (rows violated)
+associationSetSiblings[0][17] +1                               deployed ACCEPT copy ACCEPT agree 
+outputNoteAddressHash[0] +1                                    deployed ACCEPT copy ACCEPT agree 
+outputValue[0] +1                                              deployed reject copy reject agree (rows violated)
+outputValue[0] = 2^128                                         deployed reject copy reject agree (rows violated)
+outputLabel[0] +1                                              deployed reject copy reject agree (rows violated)
+
+54 cases, 54 agree, 0 DISAGREE; deployed accepts 7, rejects 47
+
+real	1m48.390s
+user	1m48.688s
+sys	0m4.591s

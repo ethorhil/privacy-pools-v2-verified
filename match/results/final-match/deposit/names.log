@@ -1,0 +1,13 @@
+reduction file 1: rows in 3059, wires in 3063, linear rows in 1996, wires set to a constant 316, wires merged (x = y) 775, rows out 1968, wires out 1972, quadratic rows out 1063, linear rows out 905
+reduction file 2: rows in 2061, wires in 2065, linear rows in 986, wires set to a constant 20, rows out 2041, wires out 2045, quadratic rows out 1063, linear rows out 978
+wires tied by value: 8; paired by structure: 0
+name pairing: 1961 pairs from the file, 0 not in either reduced system (merged or constant), 0 conflicting, 0 whose values disagree
+name pairing: plus 0 pairs unique by value that the names do not cover
+name pairing: scale factors used on the copy side (v_copy = scale * v_deployed): {}
+common internal wires proposed by value: 1961; only in file 1 (helpers): 4; only in file 2: 77; ambiguous by value: 8
+helper wires: all 4 of file 1 and all 77 of file 2 are determined by the common wires through linear rows
+linear relations among the common wires: rank 901 in both, reduced row echelon forms equal (file 1 had 905 linear rows, file 2 had 978)
+quadratic rows: 1063 in each file, equal under the matching (exact check)
+name pairing: exact check took 0 s
+control: 3 crossed-pair variants (same value class and scaled wires): Counter({'different': 3})
+RESULT: EQUIVALENT UP TO HELPER WIRES

@@ -1,0 +1,17 @@
+planted: drop-quad, row 12962 of file 1 (89815 rows): A=[(8689, 1)] B=[(8689, 1)] C=[(64182, 1)]
+reduction file 1: rows in 89814, wires in 89906, linear rows in 60055, wires set to a constant 2482, wires merged (x = y) 27843, rows 0 = 0 dropped 8, rows out 59481, wires out 59580, quadratic rows out 29752, linear rows out 29729
+reduction file 2: rows in 62249, wires in 62341, linear rows in 32124, wires set to a constant 618, rows 0 = 0 dropped 7, wires merged (x = y) 1, rows out 61623, wires out 61721, quadratic rows out 29753, linear rows out 31870
+wires matched up to a constant factor (not equal in value): 19
+wires tied by value: 15869; paired by structure: 0
+name pairing: 59130 pairs from the file, 8 not in either reduced system (merged or constant), 0 conflicting, 0 whose values disagree
+name pairing: plus 0 pairs unique by value that the names do not cover
+name pairing: scale factors used on the copy side (v_copy = scale * v_deployed): {-1: 105}
+common internal wires proposed by value: 59130; only in file 1 (helpers): 317; only in file 2: 2458; ambiguous by value: 16532
+helper wires: all 317 of file 1 and all 2458 of file 2 are determined by the common wires through linear rows
+linear relations among the common wires: rank 29412 in both, reduced row echelon forms equal (file 1 had 29729 linear rows, file 2 had 31870)
+FIRST DIFFERENCE: quadratic rows differ under the matching: 0 only in file 1, 1 only in file 2 (of 29752 / 29753)
+  file 2: (-1*w26570) * (1*w26570) = (-1*w26571)
+name pairing: zero-valued inverse wire classes with an undetermined sign: [('main.conservation.labelMatches[][].isz.inv', 2)]
+name pairing: sign +1 for classes ['main.conservation.labelMatches[][].isz.inv']: different
+name pairing: exact check took 68 s
+PLANTED RESULT: DIFFERENT

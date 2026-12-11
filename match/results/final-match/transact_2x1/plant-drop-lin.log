@@ -1,0 +1,16 @@
+planted: drop-lin, row 13626 of file 1 (89815 rows): A=[(0, 0), (9125, 1588623281481051948281702819665375989351095716731065847744945429194753291618), (9126, 20150973483166831806616161589316859364561108787264107071980580234519319472675)] B=[(0, 1)] C=[]
+reduction file 1: rows in 89814, wires in 89906, linear rows in 60054, wires set to a constant 2482, wires merged (x = y) 27843, rows 0 = 0 dropped 8, rows out 59481, wires out 59580, quadratic rows out 29753, linear rows out 29728
+reduction file 2: rows in 62249, wires in 62341, linear rows in 32124, wires set to a constant 618, rows 0 = 0 dropped 7, wires merged (x = y) 1, rows out 61623, wires out 61721, quadratic rows out 29753, linear rows out 31870
+wires matched up to a constant factor (not equal in value): 19
+wires tied by value: 15869; paired by structure: 0
+name pairing: 59130 pairs from the file, 8 not in either reduced system (merged or constant), 0 conflicting, 0 whose values disagree
+name pairing: plus 0 pairs unique by value that the names do not cover
+name pairing: scale factors used on the copy side (v_copy = scale * v_deployed): {-1: 105}
+common internal wires proposed by value: 59130; only in file 1 (helpers): 317; only in file 2: 2458; ambiguous by value: 16532
+helper wires: all 317 of file 1 and all 2458 of file 2 are determined by the common wires through linear rows
+FIRST DIFFERENCE: linear relations among the common wires differ: 0 reduced row(s) of file 1 not in file 2, 1 of file 2 not in file 1 (ranks 29411 vs 29412)
+  file 2: 1*c26795 + 1588623281481051948281702819665375989351095716731065847744945429194753291618*c26956 + -1737269388672443415630244155940415723987255613151927271717623952056489022942*c26957 + 42811174250415773314842695057445923008080755537243365507
+name pairing: zero-valued inverse wire classes with an undetermined sign: [('main.conservation.labelMatches[][].isz.inv', 2)]
+name pairing: sign +1 for classes ['main.conservation.labelMatches[][].isz.inv']: different
+name pairing: exact check took 41 s
+PLANTED RESULT: DIFFERENT

@@ -1,0 +1,109 @@
+identical copy                                                 expected same      got same      ok (0.6s)
+constraints shuffled, terms shuffled                           expected same      got same      ok (0.6s)
+A and B swapped in half of the constraints                     expected same      got same      ok (0.6s)
+every constraint scaled (A by l, B by m, C by lm)              expected same      got same      ok (0.8s)
+internal wires renumbered at random                            expected same      got same      ok (0.6s)
+all of the above together                                      expected same      got same      ok (0.9s)
+MUTANT: one coefficient changed by +1 (constraint #238)        expected different got different ok (0.2s)
+   --- what the tool prints for it:
+   | headers equal: {'prime': 21888242871839275222246405745257275088548364400416034343698204186575808495617, 'nWires': 2065, 'nPubOut': 1, 'nPubIn': 3, 'nPrvIn': 2, 'nConstraints': 2061}
+   | FIRST DIFFERENCE (found at refinement round 0: the neighbourhoods of radius 0 around these constraints differ):
+   |   1 class(es) of file 1 and 1 of file 2 have no equal-sized counterpart in the other file
+   |   file 1: class of 786 constraint(s), file 2 has 785 of this class; lowest-numbered member:
+   |     constraint #1: (-1*w10) * (1*w10) = (-1*w307)
+   |   file 2: class of 1 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+   |     constraint #238: (-1*w295) * (1*w295) = (0*w521)
+   |   (round 0: the constraint itself differs in shape, scale-free coefficients or term count)
+MUTANT: one coefficient changed by +1 (constraint #103)        expected different got different ok (0.2s)
+   --- what the tool prints for it:
+   | headers equal: {'prime': 21888242871839275222246405745257275088548364400416034343698204186575808495617, 'nWires': 2065, 'nPubOut': 1, 'nPubIn': 3, 'nPrvIn': 2, 'nConstraints': 2061}
+   | FIRST DIFFERENCE (found at refinement round 0: the neighbourhoods of radius 0 around these constraints differ):
+   |   1 class(es) of file 1 and 1 of file 2 have no equal-sized counterpart in the other file
+   |   file 1: class of 786 constraint(s), file 2 has 785 of this class; lowest-numbered member:
+   |     constraint #1: (-1*w10) * (1*w10) = (-1*w307)
+   |   file 2: class of 1 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+   |     constraint #103: (-1*w115) * (1*w115) = (0*w386)
+   |   (round 0: the constraint itself differs in shape, scale-free coefficients or term count)
+MUTANT: one wire in one term replaced by another internal wire (constraint #392) expected different got different ok (0.2s)
+   --- what the tool prints for it:
+   | headers equal: {'prime': 21888242871839275222246405745257275088548364400416034343698204186575808495617, 'nWires': 2065, 'nPubOut': 1, 'nPubIn': 3, 'nPrvIn': 2, 'nConstraints': 2061}
+   | FIRST DIFFERENCE (found at refinement round 1: the neighbourhoods of radius 1 around these constraints differ):
+   |   4 class(es) of file 1 and 4 of file 2 have no equal-sized counterpart in the other file
+   |   file 1: class of 262 constraint(s), file 2 has 261 of this class; lowest-numbered member:
+   |     constraint #2: (-1*w307) * (1*w307) = (-1*w308)
+   |   file 1: class of 2 constraint(s), file 2 has 1 of this class; lowest-numbered member:
+   |     constraint #148: (-1*w175) * (1*w175) = (-1*w431)
+   |   file 1: class of 1 constraint(s), file 2 has 0 of this class; lowest-numbered member:
+   |     constraint #936: (-1 + 1*w1926) * (1*w1926) = (0)
+   |   file 2: class of 1 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+   |     constraint #391: (-1*w691) * (1*w691) = (-1*w947)
+   |   file 2: class of 1 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+   |     constraint #392: (-1*w1926) * (1*w947) = (-1*w948)
+   |   file 2: class of 1 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+   |     constraint #936: (-1 + 1*w1926) * (1*w1926) = (0)
+MUTANT: one wire in one term replaced by another internal wire (constraint #588) expected different got different ok (0.2s)
+   --- what the tool prints for it:
+   | headers equal: {'prime': 21888242871839275222246405745257275088548364400416034343698204186575808495617, 'nWires': 2065, 'nPubOut': 1, 'nPubIn': 3, 'nPrvIn': 2, 'nConstraints': 2061}
+   | FIRST DIFFERENCE (found at refinement round 1: the neighbourhoods of radius 1 around these constraints differ):
+   |   6 class(es) of file 1 and 6 of file 2 have no equal-sized counterpart in the other file
+   |   file 1: class of 6 constraint(s), file 2 has 5 of this class; lowest-numbered member:
+   |     constraint #511: (-1*w1120) * (1*w1120) = (-1*w1533)
+   |   file 1: class of 1 constraint(s), file 2 has 0 of this class; lowest-numbered member:
+   |     constraint #588: (-1*w1584) * (1*w1145) = (-1*w1115)
+   |   file 1: class of 1 constraint(s), file 2 has 0 of this class; lowest-numbered member:
+   |     constraint #1751: (0) * (0) = (5539100337780919206842837176908516952801756637410959104376645017856664270896*w1097 + 6297628909516159190915174165284309160976659474973668336571577778869958189934*w1098 + -909597923437476655704653
+   |   file 2: class of 1 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+   |     constraint #586: (-1*w1145) * (1*w1145) = (-1*w1583)
+   |   file 2: class of 1 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+   |     constraint #588: (-1*w1584) * (1*w1488) = (-1*w1115)
+   |   file 2: class of 1 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+   |     constraint #1751: (0) * (0) = (5539100337780919206842837176908516952801756637410959104376645017856664270896*w1097 + 6297628909516159190915174165284309160976659474973668336571577778869958189934*w1098 + -909597923437476655704653
+MUTANT: one constraint dropped (#598)                          expected different got different ok (0.0s)
+   --- what the tool prints for it:
+   | FIRST DIFFERENCE: headers differ
+   |   nConstraints: file 1 = 2061, file 2 = 2060
+MUTANT: one constraint dropped (#263)                          expected different got different ok (0.0s)
+   --- what the tool prints for it:
+   | FIRST DIFFERENCE: headers differ
+   |   nConstraints: file 1 = 2061, file 2 = 2060
+MUTANT: one constraint duplicated (#430)                       expected different got different ok (0.0s)
+   --- what the tool prints for it:
+   | FIRST DIFFERENCE: headers differ
+   |   nConstraints: file 1 = 2061, file 2 = 2062
+MUTANT: one constraint duplicated (#121)                       expected different got different ok (0.0s)
+   --- what the tool prints for it:
+   | FIRST DIFFERENCE: headers differ
+   |   nConstraints: file 1 = 2061, file 2 = 2062
+MUTANT: one extra term in A (constraint #557)                  expected different got different ok (0.2s)
+   --- what the tool prints for it:
+   | headers equal: {'prime': 21888242871839275222246405745257275088548364400416034343698204186575808495617, 'nWires': 2065, 'nPubOut': 1, 'nPubIn': 3, 'nPrvIn': 2, 'nConstraints': 2061}
+   | FIRST DIFFERENCE (found at refinement round 0: the neighbourhoods of radius 0 around these constraints differ):
+   |   1 class(es) of file 1 and 1 of file 2 have no equal-sized counterpart in the other file
+   |   file 1: class of 786 constraint(s), file 2 has 785 of this class; lowest-numbered member:
+   |     constraint #1: (-1*w10) * (1*w10) = (-1*w307)
+   |   file 2: class of 1 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+   |     constraint #557: (-1*w1563 + 1*w1328) * (1*w1563) = (-1*w1564)
+   |   (round 0: the constraint itself differs in shape, scale-free coefficients or term count)
+MUTANT: one extra term in A (constraint #56)                   expected different got different ok (0.2s)
+   --- what the tool prints for it:
+   | headers equal: {'prime': 21888242871839275222246405745257275088548364400416034343698204186575808495617, 'nWires': 2065, 'nPubOut': 1, 'nPubIn': 3, 'nPrvIn': 2, 'nConstraints': 2061}
+   | FIRST DIFFERENCE (found at refinement round 0: the neighbourhoods of radius 0 around these constraints differ):
+   |   1 class(es) of file 1 and 1 of file 2 have no equal-sized counterpart in the other file
+   |   file 1: class of 786 constraint(s), file 2 has 785 of this class; lowest-numbered member:
+   |     constraint #1: (-1*w10) * (1*w10) = (-1*w307)
+   |   file 2: class of 1 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+   |     constraint #56: (-1*w343 + 1*w125) * (1*w343) = (-1*w344)
+   |   (round 0: the constraint itself differs in shape, scale-free coefficients or term count)
+MUTANT: only C of constraint #0 scaled by 2                    expected different got different ok (0.2s)
+   --- what the tool prints for it:
+   | headers equal: {'prime': 21888242871839275222246405745257275088548364400416034343698204186575808495617, 'nWires': 2065, 'nPubOut': 1, 'nPubIn': 3, 'nPrvIn': 2, 'nConstraints': 2061}
+   | FIRST DIFFERENCE (found at refinement round 0: the neighbourhoods of radius 0 around these constraints differ):
+   |   1 class(es) of file 1 and 1 of file 2 have no equal-sized counterpart in the other file
+   |   file 1: class of 1 constraint(s), file 2 has 0 of this class; lowest-numbered member:
+   |     constraint #0: (-1*w4) * (1*w4) = (-1*w9)
+   |   file 2: class of 1 constraint(s), file 1 has 0 of this class; lowest-numbered member:
+   |     constraint #0: (-1*w4) * (1*w4) = (-2*w9)
+   |   (round 0: the constraint itself differs in shape, scale-free coefficients or term count)
+
+SELFTEST OK (0 wrong)
+python3 -I tools/match-r1cs-selftest.py $B/deposit.r1cs 1  6.57s user 0.16s system 96% cpu 6.974 total

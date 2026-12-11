@@ -1,0 +1,2 @@
+Poseidon test vectors from circomlibjs 0.1.7 (`buildPoseidon`), used by `PP/Vectors.lean`.
+Package: `npm pack circomlibjs@0.1.7`, tarball sha512 (base64) `GRAUoAlKAsiiTa+PA725G9RmEmJJRc8tRFxw/zKktUxlQISGznT4hH4ESvW8FNTsrGg/nNd06sGP/Wlx0LUHVg==` equals the lockfile integrity (`pnpm-lock.yaml:4294-4295` of `privacy-pools-v2-monorepo` at `v1.0.2`); installed with `npm install ./circomlibjs-0.1.7.tgz --ignore-scripts` in an empty directory. Run: `node gen.mjs <dir>/node_modules/circomlibjs/main.js > vectors.json` (2026-11-30).

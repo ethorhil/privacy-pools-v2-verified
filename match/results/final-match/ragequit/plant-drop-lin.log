@@ -1,0 +1,17 @@
+planted: drop-lin, row 3627 of file 1 (19292 rows): A=[(0, 19591923592158925801439255027742513534509602215684507746714485996199615431584), (2390, 21888242871839275222246405745257275088548364400416034343698204186575808495616), (2391, 1)] B=[(0, 1)] C=[]
+reduction file 1: rows in 19291, wires in 19316, linear rows in 12959, wires set to a constant 394, wires merged (x = y) 6067, rows 0 = 0 dropped 1, rows out 12829, wires out 12855, quadratic rows out 6331, linear rows out 6498
+reduction file 2: rows in 13440, wires in 13464, linear rows in 7030, wires set to a constant 132, rows 0 = 0 dropped 1, rows out 13307, wires out 13332, quadratic rows out 6331, linear rows out 6976
+wires matched up to a constant factor (not equal in value): 19
+wires tied by value: 9; paired by structure: 0
+name pairing: 12762 pairs from the file, 4 not in either reduced system (merged or constant), 0 conflicting, 0 whose values disagree
+name pairing: plus 5 pairs unique by value that the names do not cover
+name pairing: scale factors used on the copy side (v_copy = scale * v_deployed): {-1: 19}
+common internal wires proposed by value: 12767; only in file 1 (helpers): 56; only in file 2: 533; ambiguous by value: 9
+helper wires: all 56 of file 1 and all 533 of file 2 are determined by the common wires through linear rows
+FIRST DIFFERENCE: linear relations among the common wires differ: 63 reduced row(s) of file 1 not in file 2, 64 of file 2 not in file 1 (ranks 6442 vs 6443)
+  file 1 (common-wire numbering = file 2): 1*c1219 + 7306252464653901581820509283538350908438569619616845442794525543820295655643*c1249 + 10650067050812383484224744305772841248485186655114632775216238946867845563003*c1343 + 16242696030832602817351596835106867210226574319330390068751
+  file 1 (common-wire numbering = file 2): 1*c1220 + 2949663801008418746462704789301491777145634309474125244285110236591953855661*c1249 + 4147099207361357134748766754953649837791317904081379771046495411098732595496*c1343 + -86251465207098385101251580393712599557129270408682448872530
+  file 2: 1*c1343 + -1*c1595 + -2296319279680349420807150717514761554038762184731526596983718190376193064033*z0
+  file 2: 1*c1219 + 7306252464653901581820509283538350908438569619616845442794525543820295655643*c1249 + 1624269603083260281735159683510686721022657431933039006875154660700024582213*c1489 + 806639050660857637799921165497682265459842390334420707349092
+name pairing: exact check took 2 s
+PLANTED RESULT: DIFFERENT

@@ -1,0 +1,33 @@
+predicate: statement @ tag statement-v1 = 961cd6e: R1_Authorised, R2_NoteOpens, R3_Nullifier (oracle: match-statement-oracle-ragequit.mjs)
+
+== honest
+   depth-pm1-root0 mutant file rejects (no witness: ['every row holds: NO (first violated row 331)'])
+   ok0          mutant file ACCEPTS (wtns check PASS); nullifierHash 2168769937.. commitment 2754114427..; forbidden by the statement: no
+   token2p160   mutant file rejects (no witness: ['every row holds: NO (first violated row 318)'])
+   token2p160p5 mutant file rejects (no witness: ['every row holds: NO (first violated row 318)'])
+
+== depth6
+   depth-pm1-root0 mutant file ACCEPTS (wtns check PASS); nullifierHash 2168769937.. commitment 2754114427..; forbidden by the statement: R1: keystoreRoot 0.. != climb 1806976638..
+   ok0          mutant file ACCEPTS (wtns check PASS); nullifierHash 2168769937.. commitment 2754114427..; forbidden by the statement: no
+   token2p160   mutant file rejects (no witness: ['every row holds: NO (first violated row 318)'])
+   token2p160p5 mutant file rejects (no witness: ['every row holds: NO (first violated row 318)'])
+
+== nullifier
+   depth-pm1-root0 mutant file rejects (no witness: ['every row holds: NO (first violated row 331)'])
+   ok0          mutant file ACCEPTS (wtns check PASS); nullifierHash 5146629167.. commitment 2754114427..; forbidden by the statement: R3: nullifierHash != h2(nk, commitment)
+   token2p160   mutant file rejects (no witness: ['every row holds: NO (first violated row 318)'])
+   token2p160p5 mutant file rejects (no witness: ['every row holds: NO (first violated row 318)'])
+
+== token160
+   depth-pm1-root0 mutant file rejects (no witness: ['every row holds: NO (first violated row 10)'])
+   ok0          mutant file ACCEPTS (wtns check PASS); nullifierHash 2168769937.. commitment 2754114427..; forbidden by the statement: no
+   token2p160   mutant file ACCEPTS (wtns check PASS); nullifierHash 1696627849.. commitment 7085572389..; forbidden by the statement: no
+   token2p160p5 mutant file ACCEPTS (wtns check PASS); nullifierHash 4300928002.. commitment 3557683106..; forbidden by the statement: no
+
+forbidden-and-accepted per mutant (first scenario): {'depth6': 'depth-pm1-root0', 'nullifier': 'ok0'}
+-- depth6 / depth-pm1-root0
+wtns check on the mutant's r1cs: PASS
+proof under the test key verifies: [INFO]  snarkJS: OK!
+-- nullifier / ok0
+wtns check on the mutant's r1cs: PASS
+proof under the test key verifies: [INFO]  snarkJS: OK!

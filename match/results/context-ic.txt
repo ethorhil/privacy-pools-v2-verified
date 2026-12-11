@@ -1,0 +1,27 @@
+deposit IC[4] (context) finite point: True, unique among the 5 IC points: True
+transact_1x1 IC[8] (context) finite point: True, unique among the 9 IC points: True
+transact_1x2 IC[9] (context) finite point: True, unique among the 10 IC points: True
+transact_1x3 IC[10] (context) finite point: True, unique among the 11 IC points: True
+transact_1x4 IC[11] (context) finite point: True, unique among the 12 IC points: True
+transact_1x5 IC[12] (context) finite point: True, unique among the 13 IC points: True
+transact_2x1 IC[9] (context) finite point: True, unique among the 10 IC points: True
+transact_2x2 IC[10] (context) finite point: True, unique among the 11 IC points: True
+transact_2x3 IC[11] (context) finite point: True, unique among the 12 IC points: True
+transact_2x4 IC[12] (context) finite point: True, unique among the 13 IC points: True
+transact_2x5 IC[13] (context) finite point: True, unique among the 14 IC points: True
+transact_3x1 IC[10] (context) finite point: True, unique among the 11 IC points: True
+transact_3x2 IC[11] (context) finite point: True, unique among the 12 IC points: True
+transact_3x3 IC[12] (context) finite point: True, unique among the 13 IC points: True
+transact_3x4 IC[13] (context) finite point: True, unique among the 14 IC points: True
+transact_3x5 IC[14] (context) finite point: True, unique among the 15 IC points: True
+transact_4x1 IC[11] (context) finite point: True, unique among the 12 IC points: True
+transact_4x2 IC[12] (context) finite point: True, unique among the 13 IC points: True
+transact_4x3 IC[13] (context) finite point: True, unique among the 14 IC points: True
+transact_4x4 IC[14] (context) finite point: True, unique among the 15 IC points: True
+transact_4x5 IC[15] (context) finite point: True, unique among the 16 IC points: True
+transact_5x1 IC[12] (context) finite point: True, unique among the 13 IC points: True
+transact_5x2 IC[13] (context) finite point: True, unique among the 14 IC points: True
+transact_5x3 IC[14] (context) finite point: True, unique among the 15 IC points: True
+transact_5x4 IC[15] (context) finite point: True, unique among the 16 IC points: True
+transact_5x5 IC[16] (context) finite point: True, unique among the 17 IC points: True
+context IC point is finite and unique in all 26 vkeys
